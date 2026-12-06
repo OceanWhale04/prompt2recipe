@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:25:45.782Z",
+  "updatedAt": "2026-12-06T22:35:51.698Z",
   "items": [
     {
       "id": "openrouter-openai-gpt-6-luna-pro",
@@ -1778,31 +1778,6 @@
       "contextWindow": 1048576
     },
     {
-      "id": "openrouter-ricursiveai-ripple-65b-preview",
-      "name": "Ricursive: Ripple 65B Preview",
-      "url": "https://openrouter.ai/models/ricursiveai/ripple-65b-preview",
-      "oneLiner": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
-      "tags": [
-        "openrouter",
-        "ricursiveai",
-        "low"
-      ],
-      "taskPatterns": [
-        "general reasoning",
-        "chat",
-        "structured generation"
-      ],
-      "keywords": [
-        "ricursiveai/ripple-65b-preview",
-        "ricursiveai",
-        "Ricursive: Ripple 65B Preview"
-      ],
-      "provider": "ricursiveai",
-      "category": "text->text",
-      "costTier": "low",
-      "contextWindow": 1048576
-    },
-    {
       "id": "openrouter-tencent-hy4",
       "name": "Tencent: Hy4",
       "url": "https://openrouter.ai/models/tencent/hy4",
@@ -2323,6 +2298,256 @@
         "inclusionAI: Ling 3.2 Flash"
       ],
       "provider": "inclusionai",
+      "category": "text+image->text",
+      "costTier": "low",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-stealth-tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "url": "https://openrouter.ai/models/stealth/tinsel-alpha",
+      "oneLiner": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow",
+      "tags": [
+        "openrouter",
+        "stealth",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "stealth/tinsel-alpha",
+        "stealth",
+        "Tinsel Alpha"
+      ],
+      "provider": "stealth",
+      "category": "text+image+file+audio+video->text",
+      "costTier": "low",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-qwen-qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "url": "https://openrouter.ai/models/qwen/qwen4-35b-a3b",
+      "oneLiner": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-runnin",
+      "tags": [
+        "openrouter",
+        "qwen",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "qwen/qwen4-35b-a3b",
+        "qwen",
+        "Qwen: Qwen4 35B A3B"
+      ],
+      "provider": "qwen",
+      "category": "text+image+video->text",
+      "costTier": "low",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-z-ai-glm-5-4",
+      "name": "Z.ai: GLM 5.4",
+      "url": "https://openrouter.ai/models/z-ai/glm-5.4",
+      "oneLiner": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabili",
+      "tags": [
+        "openrouter",
+        "z-ai",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "z-ai/glm-5.4",
+        "z-ai",
+        "Z.ai: GLM 5.4"
+      ],
+      "provider": "z-ai",
+      "category": "text+image+video->text",
+      "costTier": "medium",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-amazon-ergo-1-0",
+      "name": "Amazon Ergo",
+      "url": "https://openrouter.ai/models/amazon/ergo-1.0",
+      "oneLiner": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B activ",
+      "tags": [
+        "openrouter",
+        "amazon",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "amazon/ergo-1.0",
+        "amazon",
+        "Amazon Ergo"
+      ],
+      "provider": "amazon",
+      "category": "text->text",
+      "costTier": "medium",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-google-gemini-hydrogen-latest",
+      "name": "Google: Gemini Hydrogen Latest",
+      "url": "https://openrouter.ai/models/~google/gemini-hydrogen-latest",
+      "oneLiner": "This model always redirects to the latest model in the Gemini Hydrogen family.",
+      "tags": [
+        "openrouter",
+        "google",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "~google/gemini-hydrogen-latest",
+        "google",
+        "Google: Gemini Hydrogen Latest"
+      ],
+      "provider": "google",
+      "category": "text+image+file+audio+video->text",
+      "costTier": "medium",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-google-gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "url": "https://openrouter.ai/models/~google/gemini-carbon-latest",
+      "oneLiner": "This model always redirects to the latest model in the Gemini Carbon family.",
+      "tags": [
+        "openrouter",
+        "google",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "~google/gemini-carbon-latest",
+        "google",
+        "Google: Gemini Carbon Latest"
+      ],
+      "provider": "google",
+      "category": "text+image+file+audio+video->text",
+      "costTier": "medium",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-google-gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "url": "https://openrouter.ai/models/~google/gemini-neon-latest",
+      "oneLiner": "This model always redirects to the latest model in the Gemini Neon family.",
+      "tags": [
+        "openrouter",
+        "google",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "~google/gemini-neon-latest",
+        "google",
+        "Google: Gemini Neon Latest"
+      ],
+      "provider": "google",
+      "category": "text+image+file+audio+video->text",
+      "costTier": "medium",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-moonshotai-kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "url": "https://openrouter.ai/models/~moonshotai/kimi-pro-latest",
+      "oneLiner": "This model always redirects to the latest model in the Kimi Pro family.",
+      "tags": [
+        "openrouter",
+        "moonshotai",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "~moonshotai/kimi-pro-latest",
+        "moonshotai",
+        "MoonshotAI: Kimi Pro Latest"
+      ],
+      "provider": "moonshotai",
+      "category": "text+image+video->text",
+      "costTier": "medium",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-stepfun-step-5",
+      "name": "StepFun: Step 5",
+      "url": "https://openrouter.ai/models/stepfun/step-5",
+      "oneLiner": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 ",
+      "tags": [
+        "openrouter",
+        "stepfun",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "stepfun/step-5",
+        "stepfun",
+        "StepFun: Step 5"
+      ],
+      "provider": "stepfun",
+      "category": "text+image+video->text",
+      "costTier": "low",
+      "contextWindow": 1048576
+    },
+    {
+      "id": "openrouter-deepseek-deepseek-v4-1-flash-1017-tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "url": "https://openrouter.ai/models/deepseek/deepseek-v4.1-flash-1017:tee",
+      "oneLiner": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-ex",
+      "tags": [
+        "openrouter",
+        "deepseek",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "deepseek/deepseek-v4.1-flash-1017:tee",
+        "deepseek",
+        "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)"
+      ],
+      "provider": "deepseek",
       "category": "text+image->text",
       "costTier": "low",
       "contextWindow": 1048576
@@ -3156,6 +3381,131 @@
       "contextWindow": 1000000
     },
     {
+      "id": "openrouter-minimax-minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "url": "https://openrouter.ai/models/minimax/minimax-m4",
+      "oneLiner": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including comp",
+      "tags": [
+        "openrouter",
+        "minimax",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "minimax/minimax-m4",
+        "minimax",
+        "MiniMax: MiniMax M4"
+      ],
+      "provider": "minimax",
+      "category": "text+image+video->text",
+      "costTier": "low",
+      "contextWindow": 1000000
+    },
+    {
+      "id": "openrouter-scaledown-toolcall-free",
+      "name": "ScaleDown: Toolcall (free)",
+      "url": "https://openrouter.ai/models/scaledown/toolcall:free",
+      "oneLiner": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the",
+      "tags": [
+        "openrouter",
+        "scaledown",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "scaledown/toolcall:free",
+        "scaledown",
+        "ScaleDown: Toolcall (free)"
+      ],
+      "provider": "scaledown",
+      "category": "text->text",
+      "costTier": "low",
+      "contextWindow": 1000000
+    },
+    {
+      "id": "openrouter-anthropic-claude-mythos-5-2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "url": "https://openrouter.ai/models/anthropic/claude-mythos-5.2",
+      "oneLiner": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) f",
+      "tags": [
+        "openrouter",
+        "anthropic",
+        "high"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "anthropic/claude-mythos-5.2",
+        "anthropic",
+        "Anthropic: Claude Mythos 5.2"
+      ],
+      "provider": "anthropic",
+      "category": "text+image+file->text",
+      "costTier": "high",
+      "contextWindow": 1000000
+    },
+    {
+      "id": "openrouter-anthropic-claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "url": "https://openrouter.ai/models/anthropic/claude-mythos-5",
+      "oneLiner": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for d",
+      "tags": [
+        "openrouter",
+        "anthropic",
+        "high"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "anthropic/claude-mythos-5",
+        "anthropic",
+        "Anthropic: Claude Mythos 5"
+      ],
+      "provider": "anthropic",
+      "category": "text+image+file->text",
+      "costTier": "high",
+      "contextWindow": 1000000
+    },
+    {
+      "id": "openrouter-anthropic-claude-mythos-5-1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "url": "https://openrouter.ai/models/anthropic/claude-mythos-5.1",
+      "oneLiner": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) f",
+      "tags": [
+        "openrouter",
+        "anthropic",
+        "high"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "anthropic/claude-mythos-5.1",
+        "anthropic",
+        "Anthropic: Claude Mythos 5.1"
+      ],
+      "provider": "anthropic",
+      "category": "text+image+file->text",
+      "costTier": "high",
+      "contextWindow": 1000000
+    },
+    {
       "id": "openrouter-upstage-solar-mini4",
       "name": "Upstage: Solar Mini 4",
       "url": "https://openrouter.ai/models/upstage/solar-mini4",
@@ -3182,9 +3532,9 @@
     },
     {
       "id": "openrouter-upstage-solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "url": "https://openrouter.ai/models/upstage/solar-mini-4-5",
-      "oneLiner": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is ",
+      "oneLiner": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is ",
       "tags": [
         "openrouter",
         "upstage",
@@ -3198,7 +3548,7 @@
       "keywords": [
         "upstage/solar-mini-4-5",
         "upstage",
-        "Upstage: Solar Mini 4.5 (Preview)"
+        "Upstage: Solar Mini 4.5"
       ],
       "provider": "upstage",
       "category": "text->text",
@@ -3329,6 +3679,31 @@
       "category": "text+image+file->text",
       "costTier": "medium",
       "contextWindow": 500000
+    },
+    {
+      "id": "openrouter-openai-gpt-5-6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "url": "https://openrouter.ai/models/openai/gpt-5.6-cyber",
+      "oneLiner": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It acce",
+      "tags": [
+        "openrouter",
+        "openai",
+        "high"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "openai/gpt-5.6-cyber",
+        "openai",
+        "OpenAI: GPT-5.6 Cyber"
+      ],
+      "provider": "openai",
+      "category": "text+image->text",
+      "costTier": "high",
+      "contextWindow": 400000
     },
     {
       "id": "openrouter-unbiased-pareto-latest",
@@ -3956,6 +4331,81 @@
       "contextWindow": 262144
     },
     {
+      "id": "openrouter-recursive-flint-latest-free",
+      "name": "Recursive: Flint Latest (free)",
+      "url": "https://openrouter.ai/models/~recursive/flint-latest:free",
+      "oneLiner": "This model always redirects to the latest model in the Flint family.",
+      "tags": [
+        "openrouter",
+        "recursive",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "~recursive/flint-latest:free",
+        "recursive",
+        "Recursive: Flint Latest (free)"
+      ],
+      "provider": "recursive",
+      "category": "text->text",
+      "costTier": "low",
+      "contextWindow": 262144
+    },
+    {
+      "id": "openrouter-recursive-flint-v1-1-free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "url": "https://openrouter.ai/models/recursive/flint-v1.1:free",
+      "oneLiner": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, mult",
+      "tags": [
+        "openrouter",
+        "recursive",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "recursive/flint-v1.1:free",
+        "recursive",
+        "Recursive: Flint 1.1 (free)"
+      ],
+      "provider": "recursive",
+      "category": "text->text",
+      "costTier": "low",
+      "contextWindow": 262144
+    },
+    {
+      "id": "openrouter-inclusionai-ling-3-2-air",
+      "name": "inclusionAI: Ling 3.2 Air",
+      "url": "https://openrouter.ai/models/inclusionai/ling-3.2-air",
+      "oneLiner": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional d",
+      "tags": [
+        "openrouter",
+        "inclusionai",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "inclusionai/ling-3.2-air",
+        "inclusionai",
+        "inclusionAI: Ling 3.2 Air"
+      ],
+      "provider": "inclusionai",
+      "category": "text+image->text",
+      "costTier": "low",
+      "contextWindow": 262144
+    },
+    {
       "id": "openrouter-kt-midm-k-3-0-pro",
       "name": "KT: Mi:dm K 3.0 Pro",
       "url": "https://openrouter.ai/models/kt/midm-k-3.0-pro",
@@ -4186,6 +4636,31 @@
       "category": "text+image->text",
       "costTier": "low",
       "contextWindow": 192000
+    },
+    {
+      "id": "openrouter-ricursiveai-ripple-65b-preview",
+      "name": "Ricursive: Ripple 65B Preview",
+      "url": "https://openrouter.ai/models/ricursiveai/ripple-65b-preview",
+      "oneLiner": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16.",
+      "tags": [
+        "openrouter",
+        "ricursiveai",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "keywords": [
+        "ricursiveai/ripple-65b-preview",
+        "ricursiveai",
+        "Ricursive: Ripple 65B Preview"
+      ],
+      "provider": "ricursiveai",
+      "category": "text->text",
+      "costTier": "low",
+      "contextWindow": 131072
     },
     {
       "id": "openrouter-inclusionai-ling-3-0-flash-vl",

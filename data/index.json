@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:25:45.782Z",
+  "updatedAt": "2026-12-06T22:35:51.698Z",
   "items": [
     {
       "kind": "model",
@@ -1140,22 +1140,6 @@
     },
     {
       "kind": "model",
-      "id": "openrouter-ricursiveai-ripple-65b-preview",
-      "name": "Ricursive: Ripple 65B Preview",
-      "tags": [
-        "openrouter",
-        "ricursiveai",
-        "low"
-      ],
-      "taskPatterns": [
-        "general reasoning",
-        "chat",
-        "structured generation"
-      ],
-      "oneLiner": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16."
-    },
-    {
-      "kind": "model",
       "id": "openrouter-tencent-hy4",
       "name": "Tencent: Hy4",
       "tags": [
@@ -1489,6 +1473,166 @@
         "structured generation"
       ],
       "oneLiner": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can..."
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-stealth-tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "tags": [
+        "openrouter",
+        "stealth",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-qwen-qwen4-35b-a3b",
+      "name": "Qwen: Qwen4 35B A3B",
+      "tags": [
+        "openrouter",
+        "qwen",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-runnin"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-z-ai-glm-5-4",
+      "name": "Z.ai: GLM 5.4",
+      "tags": [
+        "openrouter",
+        "z-ai",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabili"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-amazon-ergo-1-0",
+      "name": "Amazon Ergo",
+      "tags": [
+        "openrouter",
+        "amazon",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B activ"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-google-gemini-hydrogen-latest",
+      "name": "Google: Gemini Hydrogen Latest",
+      "tags": [
+        "openrouter",
+        "google",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "This model always redirects to the latest model in the Gemini Hydrogen family."
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-google-gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "tags": [
+        "openrouter",
+        "google",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "This model always redirects to the latest model in the Gemini Carbon family."
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-google-gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "tags": [
+        "openrouter",
+        "google",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "This model always redirects to the latest model in the Gemini Neon family."
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-moonshotai-kimi-pro-latest",
+      "name": "MoonshotAI: Kimi Pro Latest",
+      "tags": [
+        "openrouter",
+        "moonshotai",
+        "medium"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "This model always redirects to the latest model in the Kimi Pro family."
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-stepfun-step-5",
+      "name": "StepFun: Step 5",
+      "tags": [
+        "openrouter",
+        "stepfun",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters. Compared with Step 5 "
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-deepseek-deepseek-v4-1-flash-1017-tee",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "tags": [
+        "openrouter",
+        "deepseek",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-ex"
     },
     {
       "kind": "model",
@@ -2023,6 +2167,86 @@
     },
     {
       "kind": "model",
+      "id": "openrouter-minimax-minimax-m4",
+      "name": "MiniMax: MiniMax M4",
+      "tags": [
+        "openrouter",
+        "minimax",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total parameters. It is suited for demanding agentic workloads, including comp"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-scaledown-toolcall-free",
+      "name": "ScaleDown: Toolcall (free)",
+      "tags": [
+        "openrouter",
+        "scaledown",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-anthropic-claude-mythos-5-2",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "tags": [
+        "openrouter",
+        "anthropic",
+        "high"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Claude Mythos 5.2 is the same model as Claude Fable 5.2, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) f"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-anthropic-claude-mythos-5",
+      "name": "Anthropic: Claude Mythos 5",
+      "tags": [
+        "openrouter",
+        "anthropic",
+        "high"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) for d"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-anthropic-claude-mythos-5-1",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "tags": [
+        "openrouter",
+        "anthropic",
+        "high"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified through its verification programs (such as the Cyber Verification Program) f"
+    },
+    {
+      "kind": "model",
       "id": "openrouter-upstage-solar-mini4",
       "name": "Upstage: Solar Mini 4",
       "tags": [
@@ -2040,7 +2264,7 @@
     {
       "kind": "model",
       "id": "openrouter-upstage-solar-mini-4-5",
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "tags": [
         "openrouter",
         "upstage",
@@ -2051,7 +2275,7 @@
         "chat",
         "structured generation"
       ],
-      "oneLiner": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 35B total and 3B active parameters and a 524K context window. It is "
+      "oneLiner": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is "
     },
     {
       "kind": "model",
@@ -2132,6 +2356,22 @@
         "structured generation"
       ],
       "oneLiner": "Grok 4.7 is SpaceXAI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6. It is particularly strong at long-running software engineering tasks, veri"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-openai-gpt-5-6-cyber",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "tags": [
+        "openrouter",
+        "openai",
+        "high"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "GPT-5.6 Cyber is OpenAI's purpose-trained cybersecurity model for approved defenders conducting authorized vulnerability research, exploit validation, and security testing. It acce"
     },
     {
       "kind": "model",
@@ -2535,6 +2775,54 @@
     },
     {
       "kind": "model",
+      "id": "openrouter-recursive-flint-latest-free",
+      "name": "Recursive: Flint Latest (free)",
+      "tags": [
+        "openrouter",
+        "recursive",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "This model always redirects to the latest model in the Flint family."
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-recursive-flint-v1-1-free",
+      "name": "Recursive: Flint 1.1 (free)",
+      "tags": [
+        "openrouter",
+        "recursive",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, mult"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-inclusionai-ling-3-2-air",
+      "name": "inclusionAI: Ling 3.2 Air",
+      "tags": [
+        "openrouter",
+        "inclusionai",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Ling-3.2-air is an open-weight, native multimodal model from inclusionAI designed to combine computational efficiency with strong reasoning, workflow automation, and professional d"
+    },
+    {
+      "kind": "model",
       "id": "openrouter-kt-midm-k-3-0-pro",
       "name": "KT: Mi:dm K 3.0 Pro",
       "tags": [
@@ -2684,6 +2972,22 @@
         "structured generation"
       ],
       "oneLiner": "Command A+ is Cohere's flagship model for enterprise agentic workflows. It accepts text and image inputs with a 192K context window, supports native tool calling with strict tool s"
+    },
+    {
+      "kind": "model",
+      "id": "openrouter-ricursiveai-ripple-65b-preview",
+      "name": "Ricursive: Ripple 65B Preview",
+      "tags": [
+        "openrouter",
+        "ricursiveai",
+        "low"
+      ],
+      "taskPatterns": [
+        "general reasoning",
+        "chat",
+        "structured generation"
+      ],
+      "oneLiner": "Ripple-65B-Preview by ricursiveAI, a 65B model with native tool calling, served in BF16."
     },
     {
       "kind": "model",
@@ -3549,6 +3853,30 @@
     },
     {
       "kind": "mcp",
+      "id": "github-xerj-org-xerj",
+      "name": "xerj",
+      "tags": [
+        "agent-memory",
+        "ai-agents",
+        "bm25",
+        "claude-code",
+        "cli",
+        "code-search",
+        "cursor",
+        "database"
+      ],
+      "taskPatterns": [
+        "agent memory",
+        "ai agents",
+        "bm25",
+        "claude code",
+        "cli",
+        "code search"
+      ],
+      "oneLiner": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without "
+    },
+    {
+      "kind": "mcp",
       "id": "github-modelcontextprotocol-python-sdk",
       "name": "python-sdk",
       "tags": [
@@ -3609,27 +3937,27 @@
     },
     {
       "kind": "mcp",
-      "id": "github-xerj-org-xerj",
-      "name": "xerj",
+      "id": "github-zhouxiaoka-autoclip",
+      "name": "autoclip",
       "tags": [
-        "agent-memory",
-        "ai-agents",
-        "bm25",
+        "ai-agent",
+        "ai-video-editor",
         "claude-code",
-        "cli",
-        "code-search",
-        "cursor",
-        "database"
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first"
       ],
       "taskPatterns": [
-        "agent memory",
-        "ai agents",
-        "bm25",
+        "ai agent",
+        "ai video editor",
         "claude code",
-        "cli",
-        "code search"
+        "content repurposing",
+        "desktop app",
+        "douyin"
       ],
-      "oneLiner": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without "
+      "oneLiner": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok"
     },
     {
       "kind": "mcp",
@@ -3729,6 +4057,24 @@
     },
     {
       "kind": "mcp",
+      "id": "github-apify-apify-mcp-server",
+      "name": "apify-mcp-server",
+      "tags": [
+        "agents",
+        "ai",
+        "mcp",
+        "mcp-server"
+      ],
+      "taskPatterns": [
+        "agents",
+        "ai",
+        "mcp",
+        "mcp server"
+      ],
+      "oneLiner": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, "
+    },
+    {
+      "kind": "mcp",
       "id": "github-nukeop-nuclear",
       "name": "nuclear",
       "tags": [
@@ -3750,48 +4096,6 @@
         "mcp"
       ],
       "oneLiner": "Streaming music player that finds free music for you"
-    },
-    {
-      "kind": "mcp",
-      "id": "github-zhouxiaoka-autoclip",
-      "name": "autoclip",
-      "tags": [
-        "ai-agent",
-        "ai-video-editor",
-        "claude-code",
-        "content-repurposing",
-        "desktop-app",
-        "douyin",
-        "instagram-reels",
-        "local-first"
-      ],
-      "taskPatterns": [
-        "ai agent",
-        "ai video editor",
-        "claude code",
-        "content repurposing",
-        "desktop app",
-        "douyin"
-      ],
-      "oneLiner": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok"
-    },
-    {
-      "kind": "mcp",
-      "id": "github-apify-apify-mcp-server",
-      "name": "apify-mcp-server",
-      "tags": [
-        "agents",
-        "ai",
-        "mcp",
-        "mcp-server"
-      ],
-      "taskPatterns": [
-        "agents",
-        "ai",
-        "mcp",
-        "mcp server"
-      ],
-      "oneLiner": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, "
     },
     {
       "kind": "mcp",
@@ -4249,7 +4553,7 @@
         "android",
         "cpp"
       ],
-      "oneLiner": "Reverse engineer anything with agents, from app behavior down to native binaries."
+      "oneLiner": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
     },
     {
       "kind": "skill",
@@ -4339,7 +4643,31 @@
         "ai search",
         "crawler"
       ],
-      "oneLiner": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API."
+      "oneLiner": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-dietrichgebert-ponytail",
+      "name": "ponytail",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "ai agents",
+        "claude",
+        "claude code",
+        "claude code plugin",
+        "cursor rules"
+      ],
+      "oneLiner": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
     },
     {
       "kind": "skill",
@@ -4688,27 +5016,57 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-dietrichgebert-ponytail",
-      "name": "ponytail",
+      "id": "github-skill-significant-gravitas-autogpt",
+      "name": "AutoGPT",
       "tags": [
-        "agent-skills",
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent-builder",
         "ai-agents",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "cursor-rules",
-        "developer-tools",
-        "llm"
+        "artificial-intelligence",
+        "automation"
       ],
       "taskPatterns": [
-        "agent skills",
-        "ai agents",
-        "claude",
-        "claude code",
-        "claude code plugin",
-        "cursor rules"
+        "agentic ai",
+        "agentic workflow",
+        "agents",
+        "ai",
+        "ai agent builder",
+        "ai agents"
       ],
-      "oneLiner": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+      "oneLiner": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-stablyai-orca",
+      "name": "orca",
+      "tags": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor-agent",
+        "devtools",
+        "automation",
+        "bot",
+        "ghostty",
+        "grok-bot"
+      ],
+      "taskPatterns": [
+        "ade",
+        "agent ide",
+        "ai agents",
+        "claude code",
+        "cli",
+        "codex",
+        "automation",
+        "bot"
+      ],
+      "oneLiner": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
     },
     {
       "kind": "skill",
@@ -4760,33 +5118,23 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-stablyai-orca",
-      "name": "orca",
+      "id": "github-skill-garrytan-gstack",
+      "name": "gstack",
       "tags": [
-        "ade",
-        "agent-ide",
+        "agent-skills",
         "ai-agents",
         "claude-code",
-        "cli",
-        "codex",
-        "cursor-agent",
-        "devtools",
-        "automation",
-        "bot",
-        "ghostty",
-        "grok-bot"
+        "code-review",
+        "codex"
       ],
       "taskPatterns": [
-        "ade",
-        "agent ide",
+        "agent skills",
         "ai agents",
         "claude code",
-        "cli",
-        "codex",
-        "automation",
-        "bot"
+        "code review",
+        "codex"
       ],
-      "oneLiner": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime."
+      "oneLiner": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents."
     },
     {
       "kind": "skill",
@@ -4811,6 +5159,48 @@
         "cursor"
       ],
       "oneLiner": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-addyosmani-agent-skills",
+      "name": "agent-skills",
+      "tags": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "antigravity",
+        "claude code",
+        "codex",
+        "cursor",
+        "skills"
+      ],
+      "oneLiner": "Production-grade engineering skills for AI coding agents."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-pbakaus-impeccable",
+      "name": "impeccable",
+      "tags": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "ai",
+        "anti slop",
+        "design",
+        "slop"
+      ],
+      "oneLiner": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     },
     {
       "kind": "skill",
@@ -4843,28 +5233,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-addyosmani-agent-skills",
-      "name": "agent-skills",
-      "tags": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "skills"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "antigravity",
-        "claude code",
-        "codex",
-        "cursor",
-        "skills"
-      ],
-      "oneLiner": "Production-grade engineering skills for AI coding agents."
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-thedotmack-claude-mem",
       "name": "claude-mem",
       "tags": [
@@ -4886,26 +5254,6 @@
         "chromadb"
       ],
       "oneLiner": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sess"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-pbakaus-impeccable",
-      "name": "impeccable",
-      "tags": [
-        "agent-skills",
-        "ai",
-        "anti-slop",
-        "design",
-        "slop"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "ai",
-        "anti slop",
-        "design",
-        "slop"
-      ],
-      "oneLiner": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships."
     },
     {
       "kind": "skill",
@@ -5014,56 +5362,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-egonex-ai-understand-anything",
-      "name": "Understand-Anything",
-      "tags": [
-        "antigravity-skills",
-        "business-knowledge",
-        "claude-code",
-        "claude-skills",
-        "codebase-analysis",
-        "codex",
-        "codex-skills",
-        "developer-tools-ai-agent"
-      ],
-      "taskPatterns": [
-        "antigravity skills",
-        "business knowledge",
-        "claude code",
-        "claude skills",
-        "codebase analysis",
-        "codex"
-      ],
-      "oneLiner": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, "
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-infiniflow-ragflow",
-      "name": "ragflow",
-      "tags": [
-        "agent-harness",
-        "agentic-ai",
-        "agentic-nagive",
-        "agentic-retrieval",
-        "agentic-search",
-        "ai",
-        "ai-agents",
-        "context-engine",
-        "agent-native-database"
-      ],
-      "taskPatterns": [
-        "agent harness",
-        "agentic ai",
-        "agentic nagive",
-        "agentic retrieval",
-        "agentic search",
-        "ai",
-        "agent native database"
-      ],
-      "oneLiner": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-heygen-com-hyperframes",
       "name": "hyperframes",
       "tags": [
@@ -5094,27 +5392,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-cheaper-inference-omniroute",
-      "name": "OmniRoute",
+      "id": "github-skill-egonex-ai-understand-anything",
+      "name": "Understand-Anything",
       "tags": [
-        "a2a",
-        "ai-agents",
-        "ai-gateway",
-        "anthropic",
-        "claude",
+        "antigravity-skills",
+        "business-knowledge",
         "claude-code",
-        "cline",
-        "codex"
+        "claude-skills",
+        "codebase-analysis",
+        "codex",
+        "codex-skills",
+        "developer-tools-ai-agent"
       ],
       "taskPatterns": [
-        "a2a",
-        "ai agents",
-        "ai gateway",
-        "anthropic",
-        "claude",
-        "claude code"
+        "antigravity skills",
+        "business knowledge",
+        "claude code",
+        "claude skills",
+        "codebase analysis",
+        "codex"
       ],
-      "oneLiner": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cur"
+      "oneLiner": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, "
     },
     {
       "kind": "skill",
@@ -5139,6 +5437,56 @@
         "dsh plugin"
       ],
       "oneLiner": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier mo"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-infiniflow-ragflow",
+      "name": "ragflow",
+      "tags": [
+        "agent-harness",
+        "agentic-ai",
+        "agentic-nagive",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine",
+        "agent-native-database"
+      ],
+      "taskPatterns": [
+        "agent harness",
+        "agentic ai",
+        "agentic nagive",
+        "agentic retrieval",
+        "agentic search",
+        "ai",
+        "agent native database"
+      ],
+      "oneLiner": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-cheaper-inference-omniroute",
+      "name": "OmniRoute",
+      "tags": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "cline",
+        "codex"
+      ],
+      "taskPatterns": [
+        "a2a",
+        "ai agents",
+        "ai gateway",
+        "anthropic",
+        "claude",
+        "claude code"
+      ],
+      "oneLiner": "~11.7B free tokens a month. 412 providers, 59 with free access. 278 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, en"
     },
     {
       "kind": "skill",
@@ -5168,30 +5516,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-bytedance-deer-flow",
-      "name": "deer-flow",
-      "tags": [
-        "agent",
-        "agentic",
-        "agentic-framework",
-        "agentic-workflow",
-        "ai",
-        "ai-agents",
-        "deep-research",
-        "harness"
-      ],
-      "taskPatterns": [
-        "agent",
-        "agentic",
-        "agentic framework",
-        "agentic workflow",
-        "ai",
-        "ai agents"
-      ],
-      "oneLiner": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles di"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-career-ops-hq-career-ops",
       "name": "career-ops",
       "tags": [
@@ -5215,6 +5539,30 @@
         "career ops"
       ],
       "oneLiner": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview "
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-bytedance-deer-flow",
+      "name": "deer-flow",
+      "tags": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "deep-research",
+        "harness"
+      ],
+      "taskPatterns": [
+        "agent",
+        "agentic",
+        "agentic framework",
+        "agentic workflow",
+        "ai",
+        "ai agents"
+      ],
+      "oneLiner": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles di"
     },
     {
       "kind": "skill",
@@ -5298,6 +5646,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-mvanhorn-last30days-skill",
+      "name": "last30days-skill",
+      "tags": [
+        "agent-skills",
+        "artificial-intelligence",
+        "automation",
+        "bot",
+        "command-line",
+        "data-science",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "artificial intelligence",
+        "automation",
+        "bot",
+        "command line",
+        "data science"
+      ],
+      "oneLiner": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-composiohq-awesome-claude-skills",
       "name": "awesome-claude-skills",
       "tags": [
@@ -5346,6 +5718,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-cathrynlavery-diagram-design",
+      "name": "diagram-design",
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "data-visualization",
+        "diagrams",
+        "drawio",
+        "mermaid",
+        "svg"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "claude code",
+        "codex",
+        "data visualization",
+        "diagrams",
+        "drawio"
+      ],
+      "oneLiner": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-diegosouzapw-omniroute",
       "name": "OmniRoute",
       "tags": [
@@ -5367,54 +5763,6 @@
         "claude code"
       ],
       "oneLiner": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Cur"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-mvanhorn-last30days-skill",
-      "name": "last30days-skill",
-      "tags": [
-        "agent-skills",
-        "artificial-intelligence",
-        "automation",
-        "bot",
-        "command-line",
-        "data-science",
-        "dsh",
-        "dsh-plugin"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "artificial intelligence",
-        "automation",
-        "bot",
-        "command line",
-        "data science"
-      ],
-      "oneLiner": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-cathrynlavery-diagram-design",
-      "name": "diagram-design",
-      "tags": [
-        "agent-skills",
-        "claude-code",
-        "codex",
-        "data-visualization",
-        "diagrams",
-        "drawio",
-        "mermaid",
-        "svg"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "claude code",
-        "codex",
-        "data visualization",
-        "diagrams",
-        "drawio"
-      ],
-      "oneLiner": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
     },
     {
       "kind": "skill",
@@ -5658,6 +6006,28 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-ayghri-i-have-adhd",
+      "name": "i-have-adhd",
+      "tags": [
+        "adhd",
+        "claude-",
+        "claude-code-plugin",
+        "claude-skills",
+        "developer-tools",
+        "productivity"
+      ],
+      "taskPatterns": [
+        "adhd",
+        "claude ",
+        "claude code plugin",
+        "claude skills",
+        "developer tools",
+        "productivity"
+      ],
+      "oneLiner": "A skill to stop your coding agent from burying the answer. ADHD-friendly output."
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-coreyhaines31-marketingskills",
       "name": "marketingskills",
       "tags": [
@@ -5682,25 +6052,25 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-ayghri-i-have-adhd",
-      "name": "i-have-adhd",
+      "id": "github-skill-emilkowalski-skills",
+      "name": "skills",
       "tags": [
-        "adhd",
-        "claude-",
-        "claude-code-plugin",
-        "claude-skills",
-        "developer-tools",
-        "productivity"
+        "agent-skills",
+        "animation",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-engineering"
       ],
       "taskPatterns": [
-        "adhd",
-        "claude ",
-        "claude code plugin",
-        "claude skills",
-        "developer tools",
-        "productivity"
+        "agent skills",
+        "animation",
+        "claude code",
+        "codex",
+        "cursor",
+        "design engineering"
       ],
-      "oneLiner": "A skill to stop your coding agent from burying the answer. ADHD-friendly output."
+      "oneLiner": "Skills for Designers and Engineers."
     },
     {
       "kind": "skill",
@@ -5748,25 +6118,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-emilkowalski-skills",
-      "name": "skills",
+      "id": "github-skill-k-dense-ai-scientific-agent-skills",
+      "name": "scientific-agent-skills",
       "tags": [
         "agent-skills",
-        "animation",
-        "claude-code",
-        "codex",
-        "cursor",
-        "design-engineering"
+        "ai-scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude",
+        "claude-skills",
+        "claudecode",
+        "clinical-research"
       ],
       "taskPatterns": [
         "agent skills",
-        "animation",
-        "claude code",
-        "codex",
-        "cursor",
-        "design engineering"
+        "ai scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude",
+        "claude skills"
       ],
-      "oneLiner": "Skills for Designers and Engineers."
+      "oneLiner": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific datab"
     },
     {
       "kind": "skill",
@@ -5791,30 +6163,6 @@
         "anthropic"
       ],
       "oneLiner": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropi"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-k-dense-ai-scientific-agent-skills",
-      "name": "scientific-agent-skills",
-      "tags": [
-        "agent-skills",
-        "ai-scientist",
-        "bioinformatics",
-        "chemoinformatics",
-        "claude",
-        "claude-skills",
-        "claudecode",
-        "clinical-research"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "ai scientist",
-        "bioinformatics",
-        "chemoinformatics",
-        "claude",
-        "claude skills"
-      ],
-      "oneLiner": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific datab"
     },
     {
       "kind": "skill",
@@ -5882,27 +6230,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-voltagent-awesome-openclaw-skills",
-      "name": "awesome-openclaw-skills",
+      "id": "github-skill-herdrdev-herdr",
+      "name": "herdr",
       "tags": [
-        "agent-skills",
-        "awesome",
-        "awesome-list",
-        "awesome-lists",
-        "clawd",
-        "clawdbot",
-        "clawdbot-skill",
-        "clawdhub"
+        "agent",
+        "agent-orchestration",
+        "ai",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents"
       ],
       "taskPatterns": [
-        "agent skills",
-        "awesome",
-        "awesome list",
-        "awesome lists",
-        "clawd",
-        "clawdbot"
+        "agent",
+        "agent orchestration",
+        "ai",
+        "ai agents",
+        "claude code",
+        "cli"
       ],
-      "oneLiner": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞"
+      "oneLiner": "the runtime your coding agents live on"
     },
     {
       "kind": "skill",
@@ -5943,27 +6291,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-herdrdev-herdr",
-      "name": "herdr",
+      "id": "github-skill-voltagent-awesome-openclaw-skills",
+      "name": "awesome-openclaw-skills",
       "tags": [
-        "agent",
-        "agent-orchestration",
-        "ai",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents"
+        "agent-skills",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "clawd",
+        "clawdbot",
+        "clawdbot-skill",
+        "clawdhub"
       ],
       "taskPatterns": [
-        "agent",
-        "agent orchestration",
-        "ai",
-        "ai agents",
-        "claude code",
-        "cli"
+        "agent skills",
+        "awesome",
+        "awesome list",
+        "awesome lists",
+        "clawd",
+        "clawdbot"
       ],
-      "oneLiner": "the runtime your coding agents live on"
+      "oneLiner": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞"
     },
     {
       "kind": "skill",
@@ -6063,6 +6411,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-librechat-ai-librechat",
+      "name": "LibreChat",
+      "tags": [
+        "agentic-ai",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "artificial-intelligence",
+        "claude",
+        "deepseek",
+        "gemini"
+      ],
+      "taskPatterns": [
+        "agentic ai",
+        "ai",
+        "ai agents",
+        "anthropic",
+        "artificial intelligence",
+        "claude"
+      ],
+      "oneLiner": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpre"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-reactive-resume-reactive-resume",
       "name": "reactive-resume",
       "tags": [
@@ -6084,6 +6456,30 @@
         "mcp server"
       ],
       "oneLiner": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-yetone-magpie",
+      "name": "magpie",
+      "tags": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "gemini-cli",
+        "github-copilot"
+      ],
+      "taskPatterns": [
+        "ai agents",
+        "chatgpt",
+        "claude",
+        "claude code",
+        "codex",
+        "deepseek"
+      ],
+      "oneLiner": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the "
     },
     {
       "kind": "skill",
@@ -6131,30 +6527,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-yetone-magpie",
-      "name": "magpie",
-      "tags": [
-        "ai-agents",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "deepseek",
-        "gemini-cli",
-        "github-copilot"
-      ],
-      "taskPatterns": [
-        "ai agents",
-        "chatgpt",
-        "claude",
-        "claude code",
-        "codex",
-        "deepseek"
-      ],
-      "oneLiner": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the "
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-wshobson-agents",
       "name": "agents",
       "tags": [
@@ -6179,30 +6551,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-tinyhumansai-openhuman",
-      "name": "openhuman",
-      "tags": [
-        "agent-orchestration",
-        "ai-agents",
-        "ai-assistant",
-        "desktop",
-        "llm",
-        "local-first",
-        "mcp",
-        "personal-ai"
-      ],
-      "taskPatterns": [
-        "agent orchestration",
-        "ai agents",
-        "ai assistant",
-        "desktop",
-        "llm",
-        "local first"
-      ],
-      "oneLiner": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS."
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-gitroomhq-postiz-app",
       "name": "postiz-app",
       "tags": [
@@ -6224,6 +6572,30 @@
         "open source"
       ],
       "oneLiner": "📨 The ultimate agentic social media scheduling tool 🤖"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-tinyhumansai-openhuman",
+      "name": "openhuman",
+      "tags": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-assistant",
+        "desktop",
+        "llm",
+        "local-first",
+        "mcp",
+        "personal-ai"
+      ],
+      "taskPatterns": [
+        "agent orchestration",
+        "ai agents",
+        "ai assistant",
+        "desktop",
+        "llm",
+        "local first"
+      ],
+      "oneLiner": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS."
     },
     {
       "kind": "skill",
@@ -6405,7 +6777,7 @@
         "document processing",
         "edtech"
       ],
-      "oneLiner": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work."
+      "oneLiner": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents."
     },
     {
       "kind": "skill",
@@ -6433,30 +6805,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-itzcrazykns-vane",
-      "name": "Vane",
-      "tags": [
-        "ai-agents",
-        "ai-search-engine",
-        "answering-engine",
-        "artificial-intelligence",
-        "llm",
-        "machine-learning",
-        "open-source-ai-search-engine",
-        "perplexica"
-      ],
-      "taskPatterns": [
-        "ai agents",
-        "ai search engine",
-        "answering engine",
-        "artificial intelligence",
-        "llm",
-        "machine learning"
-      ],
-      "oneLiner": "Vane is an AI-powered answering engine."
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-voltagent-awesome-agent-skills",
       "name": "awesome-agent-skills",
       "tags": [
@@ -6480,6 +6828,30 @@
         "claude skills"
       ],
       "oneLiner": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-itzcrazykns-vane",
+      "name": "Vane",
+      "tags": [
+        "ai-agents",
+        "ai-search-engine",
+        "answering-engine",
+        "artificial-intelligence",
+        "llm",
+        "machine-learning",
+        "open-source-ai-search-engine",
+        "perplexica"
+      ],
+      "taskPatterns": [
+        "ai agents",
+        "ai search engine",
+        "answering engine",
+        "artificial intelligence",
+        "llm",
+        "machine learning"
+      ],
+      "oneLiner": "Vane is an AI-powered answering engine."
     },
     {
       "kind": "skill",
@@ -6531,6 +6903,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-elementalsouls-claude-bughunter",
+      "name": "Claude-BugHunter",
+      "tags": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "bugbounty",
+        "bugcrowd",
+        "claude",
+        "claude-code"
+      ],
+      "taskPatterns": [
+        "ai security",
+        "anthropic",
+        "application security",
+        "bug bounty",
+        "bugbounty",
+        "bugcrowd"
+      ],
+      "oneLiner": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, pl"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-agentscope-ai-qwenpaw",
       "name": "QwenPaw",
       "tags": [
@@ -6579,30 +6975,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-mukul975-anthropic-cybersecurity-skills",
-      "name": "Anthropic-Cybersecurity-Skills",
-      "tags": [
-        "ai-agents",
-        "claude-code",
-        "cloud-security",
-        "cybersecurity",
-        "devsecops",
-        "ethical-hacking",
-        "incident-response",
-        "infosec"
-      ],
-      "taskPatterns": [
-        "ai agents",
-        "claude code",
-        "cloud security",
-        "cybersecurity",
-        "devsecops",
-        "ethical hacking"
-      ],
-      "oneLiner": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io s"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-topoteretes-cognee",
       "name": "cognee",
       "tags": [
@@ -6624,6 +6996,30 @@
         "cognitive architecture"
       ],
       "oneLiner": "Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-mukul975-anthropic-cybersecurity-skills",
+      "name": "Anthropic-Cybersecurity-Skills",
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "cloud-security",
+        "cybersecurity",
+        "devsecops",
+        "ethical-hacking",
+        "incident-response",
+        "infosec"
+      ],
+      "taskPatterns": [
+        "ai agents",
+        "claude code",
+        "cloud security",
+        "cybersecurity",
+        "devsecops",
+        "ethical hacking"
+      ],
+      "oneLiner": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io s"
     },
     {
       "kind": "skill",
@@ -6834,27 +7230,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-elementalsouls-claude-bughunter",
-      "name": "Claude-BugHunter",
+      "id": "github-skill-nvidia-skillspector",
+      "name": "SkillSpector",
       "tags": [
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
         "ai-security",
-        "anthropic",
-        "application-security",
-        "bug-bounty",
-        "bugbounty",
-        "bugcrowd",
-        "claude",
-        "claude-code"
+        "claude-code",
+        "mcp",
+        "prompt-injection",
+        "security-scanner"
       ],
       "taskPatterns": [
+        "agent security",
+        "agent skills",
+        "agentic ai",
         "ai security",
-        "anthropic",
-        "application security",
-        "bug bounty",
-        "bugbounty",
-        "bugcrowd"
+        "claude code",
+        "mcp"
       ],
-      "oneLiner": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, pl"
+      "oneLiner": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex,"
     },
     {
       "kind": "skill",
@@ -6902,30 +7298,6 @@
         "claude skills"
       ],
       "oneLiner": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against "
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-nvidia-skillspector",
-      "name": "SkillSpector",
-      "tags": [
-        "agent-security",
-        "agent-skills",
-        "agentic-ai",
-        "ai-security",
-        "claude-code",
-        "mcp",
-        "prompt-injection",
-        "security-scanner"
-      ],
-      "taskPatterns": [
-        "agent security",
-        "agent skills",
-        "agentic ai",
-        "ai security",
-        "claude code",
-        "mcp"
-      ],
-      "oneLiner": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex,"
     },
     {
       "kind": "skill",
@@ -6983,6 +7355,54 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-citrolabs-ego-lite",
+      "name": "ego-lite",
+      "tags": [
+        "agent-skills",
+        "ai-agent",
+        "automation",
+        "browser",
+        "browser-automation",
+        "claude-code",
+        "codex",
+        "hermes-agent"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "ai agent",
+        "automation",
+        "browser",
+        "browser automation",
+        "claude code"
+      ],
+      "oneLiner": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. "
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-lemomo-ai-lemo-opuscar",
+      "name": "lemo-opuscar",
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas",
+        "claude",
+        "claude-code"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "ai agents",
+        "ai short film",
+        "ai video",
+        "animation",
+        "canvas"
+      ],
+      "oneLiner": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with n"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-pascalorg-editor",
       "name": "editor",
       "tags": [
@@ -7027,54 +7447,6 @@
         "llm agent"
       ],
       "oneLiner": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time."
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-nocobase-nocobase",
-      "name": "nocobase",
-      "tags": [
-        "admin-dashboard",
-        "agent-skills",
-        "agentic-ai",
-        "ai-agent",
-        "ai-agents",
-        "ai-governance",
-        "claude-code",
-        "codex"
-      ],
-      "taskPatterns": [
-        "admin dashboard",
-        "agent skills",
-        "agentic ai",
-        "ai agent",
-        "ai agents",
-        "ai governance"
-      ],
-      "oneLiner": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and gover"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-citrolabs-ego-lite",
-      "name": "ego-lite",
-      "tags": [
-        "agent-skills",
-        "ai-agent",
-        "automation",
-        "browser",
-        "browser-automation",
-        "claude-code",
-        "codex",
-        "hermes-agent"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "ai agent",
-        "automation",
-        "browser",
-        "browser automation",
-        "claude code"
-      ],
-      "oneLiner": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. "
     },
     {
       "kind": "skill",
@@ -7126,6 +7498,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-nocobase-nocobase",
+      "name": "nocobase",
+      "tags": [
+        "admin-dashboard",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-governance",
+        "claude-code",
+        "codex"
+      ],
+      "taskPatterns": [
+        "admin dashboard",
+        "agent skills",
+        "agentic ai",
+        "ai agent",
+        "ai agents",
+        "ai governance"
+      ],
+      "oneLiner": "NocoBase is the open-source platform for building, running, and evolving business systems with AI. Agents write the code and do the work, NocoBase provides the foundation and gover"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-latent-spaces-brag",
       "name": "brag",
       "tags": [
@@ -7145,30 +7541,6 @@
         "video generation"
       ],
       "oneLiner": "You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command."
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-lemomo-ai-lemo-opuscar",
-      "name": "lemo-opuscar",
-      "tags": [
-        "agent-skills",
-        "ai-agents",
-        "ai-short-film",
-        "ai-video",
-        "animation",
-        "canvas",
-        "claude",
-        "claude-code"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "ai agents",
-        "ai short film",
-        "ai video",
-        "animation",
-        "canvas"
-      ],
-      "oneLiner": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with n"
     },
     {
       "kind": "skill",
@@ -7298,6 +7670,24 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-nidhinjs-prompt-master",
+      "name": "prompt-master",
+      "tags": [
+        "claude-ai",
+        "claude-skills",
+        "llm",
+        "prompt-engineering"
+      ],
+      "taskPatterns": [
+        "claude ai",
+        "claude skills",
+        "llm",
+        "prompt engineering"
+      ],
+      "oneLiner": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-dreammis-social-auto-upload",
       "name": "social-auto-upload",
       "tags": [
@@ -7317,24 +7707,6 @@
         "youtube"
       ],
       "oneLiner": "自动化上传视频到社交媒体：抖音、小红书、视频号、tiktok、youtube、bilibili"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-nidhinjs-prompt-master",
-      "name": "prompt-master",
-      "tags": [
-        "claude-ai",
-        "claude-skills",
-        "llm",
-        "prompt-engineering"
-      ],
-      "taskPatterns": [
-        "claude ai",
-        "claude skills",
-        "llm",
-        "prompt engineering"
-      ],
-      "oneLiner": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention"
     },
     {
       "kind": "skill",
@@ -7434,30 +7806,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-yusufkaraaslan-skill-seekers",
-      "name": "Skill_Seekers",
-      "tags": [
-        "ai-tools",
-        "ast-parser",
-        "automation",
-        "claude-ai",
-        "claude-skills",
-        "code-analysis",
-        "conflict-detection",
-        "documentation"
-      ],
-      "taskPatterns": [
-        "ai tools",
-        "ast parser",
-        "automation",
-        "claude ai",
-        "claude skills",
-        "code analysis"
-      ],
-      "oneLiner": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-imbad0202-academic-research-skills-codex",
       "name": "academic-research-skills-codex",
       "tags": [
@@ -7479,6 +7827,30 @@
         "literature review"
       ],
       "oneLiner": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-yusufkaraaslan-skill-seekers",
+      "name": "Skill_Seekers",
+      "tags": [
+        "ai-tools",
+        "ast-parser",
+        "automation",
+        "claude-ai",
+        "claude-skills",
+        "code-analysis",
+        "conflict-detection",
+        "documentation"
+      ],
+      "taskPatterns": [
+        "ai tools",
+        "ast parser",
+        "automation",
+        "claude ai",
+        "claude skills",
+        "code analysis"
+      ],
+      "oneLiner": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection"
     },
     {
       "kind": "skill",
@@ -7618,7 +7990,7 @@
         "claude marketplace",
         "claude skills"
       ],
-      "oneLiner": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer."
+      "oneLiner": "72 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer."
     },
     {
       "kind": "skill",
@@ -7668,6 +8040,54 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-jakeschincariol-replica-skill",
+      "name": "replica-skill",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "app-clone",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "indie-hacker",
+        "reverse-engineering"
+      ],
+      "taskPatterns": [
+        "agent",
+        "agent skills",
+        "app clone",
+        "claude",
+        "claude code",
+        "claude skills"
+      ],
+      "oneLiner": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-ryze-ai-adgent-open-seo-mcp-claude-skills",
+      "name": "open-seo-mcp-claude-skills",
+      "tags": [
+        "ai-seo",
+        "ai-visibility",
+        "backlinks",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "dataforseo",
+        "generative-engine-optimization"
+      ],
+      "taskPatterns": [
+        "ai seo",
+        "ai visibility",
+        "backlinks",
+        "claude",
+        "claude code",
+        "claude skills"
+      ],
+      "oneLiner": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector."
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-the-pocket-pocketflow",
       "name": "PocketFlow",
       "tags": [
@@ -7689,6 +8109,26 @@
         "ai frameworks"
       ],
       "oneLiner": "Pocket Flow: 100-line LLM framework. Let Agents build Agents!"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-jakeschincariol-day-trader-skill",
+      "name": "day-trader-skill",
+      "tags": [
+        "backtesting",
+        "claude",
+        "claude-skills",
+        "day-trading",
+        "stock-market"
+      ],
+      "taskPatterns": [
+        "backtesting",
+        "claude",
+        "claude skills",
+        "day trading",
+        "stock market"
+      ],
+      "oneLiner": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar."
     },
     {
       "kind": "skill",
@@ -7733,30 +8173,6 @@
         "autonomous agents"
       ],
       "oneLiner": "Multi-Agent Harness for Production AI"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-jakeschincariol-replica-skill",
-      "name": "replica-skill",
-      "tags": [
-        "agent",
-        "agent-skills",
-        "app-clone",
-        "claude",
-        "claude-code",
-        "claude-skills",
-        "indie-hacker",
-        "reverse-engineering"
-      ],
-      "taskPatterns": [
-        "agent",
-        "agent skills",
-        "app clone",
-        "claude",
-        "claude code",
-        "claude skills"
-      ],
-      "oneLiner": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT."
     },
     {
       "kind": "skill",
@@ -7808,6 +8224,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-anbeime-skill",
+      "name": "skill",
+      "tags": [
+        "agent-skills",
+        "claude-skills",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "developer-tools",
+        "dsh-plugin",
+        "finance-skill"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "claude skills",
+        "codex",
+        "deepseek",
+        "deepseek harness",
+        "developer tools"
+      ],
+      "oneLiner": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill libra"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-agents365-ai-drawio-skill",
       "name": "drawio-skill",
       "tags": [
@@ -7832,23 +8272,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-jakeschincariol-day-trader-skill",
-      "name": "day-trader-skill",
+      "id": "github-skill-kaomei-stickman-video-director",
+      "name": "stickman-video-director",
       "tags": [
-        "backtesting",
-        "claude",
+        "agent-skills",
+        "ai-animation-generator",
+        "ai-video-production",
+        "animation",
+        "claude-code",
         "claude-skills",
-        "day-trading",
-        "stock-market"
+        "codex-skill",
+        "content-creation"
       ],
       "taskPatterns": [
-        "backtesting",
-        "claude",
-        "claude skills",
-        "day trading",
-        "stock market"
+        "agent skills",
+        "ai animation generator",
+        "ai video production",
+        "animation",
+        "claude code",
+        "claude skills"
       ],
-      "oneLiner": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar."
+      "oneLiner": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & o"
     },
     {
       "kind": "skill",
@@ -7873,30 +8317,6 @@
         "google ads"
       ],
       "oneLiner": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X):"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-anbeime-skill",
-      "name": "skill",
-      "tags": [
-        "agent-skills",
-        "claude-skills",
-        "codex",
-        "deepseek",
-        "deepseek-harness",
-        "developer-tools",
-        "dsh-plugin",
-        "finance-skill"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "claude skills",
-        "codex",
-        "deepseek",
-        "deepseek harness",
-        "developer tools"
-      ],
-      "oneLiner": "收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill libra"
     },
     {
       "kind": "skill",
@@ -7948,54 +8368,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-evomap-evolver",
-      "name": "evolver",
-      "tags": [
-        "a2a",
-        "agent-evolution",
-        "agent-framework",
-        "agent-protocol",
-        "ai-agent",
-        "auditable-ai",
-        "autonomous-agent",
-        "cli"
-      ],
-      "taskPatterns": [
-        "a2a",
-        "agent evolution",
-        "agent framework",
-        "agent protocol",
-        "ai agent",
-        "auditable ai"
-      ],
-      "oneLiner": "The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-kaomei-stickman-video-director",
-      "name": "stickman-video-director",
-      "tags": [
-        "agent-skills",
-        "ai-animation-generator",
-        "ai-video-production",
-        "animation",
-        "claude-code",
-        "claude-skills",
-        "codex-skill",
-        "content-creation"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "ai animation generator",
-        "ai video production",
-        "animation",
-        "claude code",
-        "claude skills"
-      ],
-      "oneLiner": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & o"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-zenstory-ai-oh-story-claudecode",
       "name": "oh-story-claudecode",
       "tags": [
@@ -8017,6 +8389,30 @@
         "chinese novel"
       ],
       "oneLiner": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-ryze-ai-adgent-marketing-engineering-skills",
+      "name": "marketing-engineering-skills",
+      "tags": [
+        "ai-visibility",
+        "claude-code",
+        "claude-desktop",
+        "claude-marketing-skills",
+        "claude-plugin",
+        "claude-skills",
+        "claude-skills-for-marketing",
+        "cursor"
+      ],
+      "taskPatterns": [
+        "ai visibility",
+        "claude code",
+        "claude desktop",
+        "claude marketing skills",
+        "claude plugin",
+        "claude skills"
+      ],
+      "oneLiner": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp "
     },
     {
       "kind": "skill",
@@ -8044,51 +8440,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-irinabuht12-oss-marketing-skills",
-      "name": "marketing-skills",
+      "id": "github-skill-evomap-evolver",
+      "name": "evolver",
       "tags": [
-        "ai-visibility",
-        "claude-code",
-        "claude-desktop",
-        "claude-marketing-skills",
-        "claude-plugin",
-        "claude-skills",
-        "claude-skills-for-marketing",
-        "cursor"
+        "a2a",
+        "agent-evolution",
+        "agent-framework",
+        "agent-protocol",
+        "ai-agent",
+        "auditable-ai",
+        "autonomous-agent",
+        "cli"
       ],
       "taskPatterns": [
-        "ai visibility",
-        "claude code",
-        "claude desktop",
-        "claude marketing skills",
-        "claude plugin",
-        "claude skills"
+        "a2a",
+        "agent evolution",
+        "agent framework",
+        "agent protocol",
+        "ai agent",
+        "auditable ai"
       ],
-      "oneLiner": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp "
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-gosom-google-maps-scraper",
-      "name": "google-maps-scraper",
-      "tags": [
-        "agent-skills",
-        "claude-skills",
-        "codex-skills",
-        "distributed-scraper",
-        "distributed-scraping",
-        "golang",
-        "google-maps",
-        "google-maps-scraping"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "claude skills",
-        "codex skills",
-        "distributed scraper",
-        "distributed scraping",
-        "golang"
-      ],
-      "oneLiner": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or co"
+      "oneLiner": "The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai"
     },
     {
       "kind": "skill",
@@ -8116,61 +8488,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-jnmetacode-superpowers-zh",
-      "name": "superpowers-zh",
+      "id": "github-skill-gosom-google-maps-scraper",
+      "name": "google-maps-scraper",
       "tags": [
         "agent-skills",
-        "agentic-coding",
-        "ai-coding",
-        "chinese",
-        "claude-code",
-        "code-review",
-        "cursor",
-        "gemini-cli"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "agentic coding",
-        "ai coding",
-        "chinese",
-        "claude code",
-        "code review"
-      ],
-      "oneLiner": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-xixu-me-xget",
-      "name": "xget",
-      "tags": [
-        "agent-skills",
-        "xget"
-      ],
-      "taskPatterns": [
-        "agent skills",
-        "xget"
-      ],
-      "oneLiner": "Ultra-high-performance, secure, all-in-one acceleration engine for developer resources"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-deanpeters-product-manager-skills",
-      "name": "Product-Manager-Skills",
-      "tags": [
-        "ai-agents",
-        "ai-product-management",
         "claude-skills",
-        "pm-frameworks",
-        "product-management"
+        "codex-skills",
+        "distributed-scraper",
+        "distributed-scraping",
+        "golang",
+        "google-maps",
+        "google-maps-scraping"
       ],
       "taskPatterns": [
-        "ai agents",
-        "ai product management",
+        "agent skills",
         "claude skills",
-        "pm frameworks",
-        "product management"
+        "codex skills",
+        "distributed scraper",
+        "distributed scraping",
+        "golang"
       ],
-      "oneLiner": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents."
+      "oneLiner": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or co"
     },
     {
       "kind": "skill",
@@ -8198,27 +8536,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-yaoapp-yao",
-      "name": "yao",
+      "id": "github-skill-irinabuht12-oss-marketing-skills",
+      "name": "marketing-skills",
       "tags": [
-        "agent-harness",
-        "agent-orchestration",
-        "agent-skills",
-        "agent-workspaces",
-        "ai-agents",
-        "ai-native",
+        "ai-visibility",
         "claude-code",
-        "coding-agent"
+        "claude-desktop",
+        "claude-marketing-skills",
+        "claude-plugin",
+        "claude-skills",
+        "claude-skills-for-marketing",
+        "cursor"
       ],
       "taskPatterns": [
-        "agent harness",
-        "agent orchestration",
-        "agent skills",
-        "agent workspaces",
-        "ai agents",
-        "ai native"
+        "ai visibility",
+        "claude code",
+        "claude desktop",
+        "claude marketing skills",
+        "claude plugin",
+        "claude skills"
       ],
-      "oneLiner": "✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted."
+      "oneLiner": "Claude skills for marketing: 49 free marketing skills for Claude Code and claude.ai (Google Ads, Meta Ads, SEO, AI visibility) + the Ryze Google Ads MCP / Meta Ads MCP: claude mcp "
     },
     {
       "kind": "skill",
@@ -8243,6 +8581,88 @@
         "codex"
       ],
       "oneLiner": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-jnmetacode-superpowers-zh",
+      "name": "superpowers-zh",
+      "tags": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-coding",
+        "chinese",
+        "claude-code",
+        "code-review",
+        "cursor",
+        "gemini-cli"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "agentic coding",
+        "ai coding",
+        "chinese",
+        "claude code",
+        "code review"
+      ],
+      "oneLiner": "🦸 AI 编程超能力 · 中文增强版 — superpowers（250k+ ⭐）完整汉化 + 4 个中国原创 skills，让 Claude Code / Copilot CLI / Hermes Agent / Cursor / Windsurf / Kiro / Gemini CLI / Qoder 等 26 款 AI 编程工具真正会干活"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-deanpeters-product-manager-skills",
+      "name": "Product-Manager-Skills",
+      "tags": [
+        "ai-agents",
+        "ai-product-management",
+        "claude-skills",
+        "pm-frameworks",
+        "product-management"
+      ],
+      "taskPatterns": [
+        "ai agents",
+        "ai product management",
+        "claude skills",
+        "pm frameworks",
+        "product management"
+      ],
+      "oneLiner": "Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-xixu-me-xget",
+      "name": "xget",
+      "tags": [
+        "agent-skills",
+        "xget"
+      ],
+      "taskPatterns": [
+        "agent skills",
+        "xget"
+      ],
+      "oneLiner": "Ultra-high-performance, secure, all-in-one acceleration engine for developer resources"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-yaoapp-yao",
+      "name": "yao",
+      "tags": [
+        "agent-harness",
+        "agent-orchestration",
+        "agent-skills",
+        "agent-workspaces",
+        "ai-agents",
+        "ai-native",
+        "claude-code",
+        "coding-agent"
+      ],
+      "taskPatterns": [
+        "agent harness",
+        "agent orchestration",
+        "agent skills",
+        "agent workspaces",
+        "ai agents",
+        "ai native"
+      ],
+      "oneLiner": "✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or API. Self-hosted."
     },
     {
       "kind": "skill",
@@ -8354,30 +8774,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-devin-axis-ipollowork",
-      "name": "iPolloWork",
-      "tags": [
-        "agent-collaboration",
-        "agent-skills",
-        "ai-agents",
-        "ai-work",
-        "claude-code",
-        "codex",
-        "codex-plugin",
-        "deepseek-harness"
-      ],
-      "taskPatterns": [
-        "agent collaboration",
-        "agent skills",
-        "ai agents",
-        "ai work",
-        "claude code",
-        "codex"
-      ],
-      "oneLiner": "Enterprise-grade, local-first Agent Workbench for people and agent teams. A unified multi-engine workspace for Codex Harness, DeepSeek Harness, and OpenCode, with unified plugins a"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-qingyuna-answer-me-with-html",
       "name": "answer-me-with-html",
       "tags": [
@@ -8399,6 +8795,30 @@
         "claude skills"
       ],
       "oneLiner": "Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-devin-axis-ipollowork",
+      "name": "iPolloWork",
+      "tags": [
+        "agent-collaboration",
+        "agent-skills",
+        "ai-agents",
+        "ai-work",
+        "claude-code",
+        "codex",
+        "codex-plugin",
+        "deepseek-harness"
+      ],
+      "taskPatterns": [
+        "agent collaboration",
+        "agent skills",
+        "ai agents",
+        "ai work",
+        "claude code",
+        "codex"
+      ],
+      "oneLiner": "Enterprise-grade, local-first Agent Workbench for people and agent teams. A unified multi-engine workspace for Codex Harness, DeepSeek Harness, and OpenCode, with unified plugins a"
     },
     {
       "kind": "skill",
@@ -8444,6 +8864,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-sergebulaev-linkedin-skills",
+      "name": "linkedin-skills",
+      "tags": [
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "ai-content",
+        "ai-marketing",
+        "anthropic",
+        "awesome-claude",
+        "claude-code"
+      ],
+      "taskPatterns": [
+        "agent skill",
+        "agent skills",
+        "ai agents",
+        "ai content",
+        "ai marketing",
+        "anthropic"
+      ],
+      "oneLiner": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cad"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-ikaijua-awesome-aitools",
       "name": "Awesome-AITools",
       "tags": [
@@ -8472,27 +8916,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-sergebulaev-linkedin-skills",
-      "name": "linkedin-skills",
+      "id": "github-skill-backnotprop-pstack",
+      "name": "pstack",
       "tags": [
-        "agent-skill",
         "agent-skills",
+        "agentskills",
         "ai-agents",
-        "ai-content",
-        "ai-marketing",
-        "anthropic",
-        "awesome-claude",
-        "claude-code"
+        "antigravity",
+        "backnotprop",
+        "claude-code",
+        "claude-skills",
+        "codex"
       ],
       "taskPatterns": [
-        "agent skill",
         "agent skills",
+        "agentskills",
         "ai agents",
-        "ai content",
-        "ai marketing",
-        "anthropic"
+        "antigravity",
+        "backnotprop",
+        "claude code"
       ],
-      "oneLiner": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cad"
+      "oneLiner": "Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering"
     },
     {
       "kind": "skill",
@@ -8666,30 +9110,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-zenbu-labs-terminal-browser",
-      "name": "terminal-browser",
-      "tags": [
-        "browser",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "cli",
-        "codex",
-        "herdr-plugin",
-        "rust"
-      ],
-      "taskPatterns": [
-        "browser",
-        "claude code",
-        "claude code plugin",
-        "claude skills",
-        "cli",
-        "codex"
-      ],
-      "oneLiner": "A real browser inside your terminal"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-wangnov-codex-app-mirror",
       "name": "codex-app-mirror",
       "tags": [
@@ -8711,6 +9131,30 @@
         "msix"
       ],
       "oneLiner": "原样镜像官方 Codex 桌面应用:每 15 分钟探测、SHA256 可校验、国内直连下载、 Mac 可增量更新 | Verbatim, verifiable mirror of the official Codex desktop app — probed every 15 min, with a Sparkle delta-update feed."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-zenbu-labs-terminal-browser",
+      "name": "terminal-browser",
+      "tags": [
+        "browser",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "cli",
+        "codex",
+        "herdr-plugin",
+        "rust"
+      ],
+      "taskPatterns": [
+        "browser",
+        "claude code",
+        "claude code plugin",
+        "claude skills",
+        "cli",
+        "codex"
+      ],
+      "oneLiner": "A real browser inside your terminal"
     },
     {
       "kind": "skill",
@@ -8810,6 +9254,24 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-thudm-agentbench",
+      "name": "AgentBench",
+      "tags": [
+        "chatgpt",
+        "gpt-4",
+        "llm",
+        "llm-agent"
+      ],
+      "taskPatterns": [
+        "chatgpt",
+        "gpt 4",
+        "llm",
+        "llm agent"
+      ],
+      "oneLiner": "A Comprehensive Benchmark to Evaluate LLMs as Agents (ICLR'24)"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-shroominic-codeinterpreter-api",
       "name": "codeinterpreter-api",
       "tags": [
@@ -8829,24 +9291,6 @@
         "llm agent"
       ],
       "oneLiner": "👾 Open source implementation of the ChatGPT Code Interpreter"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-thudm-agentbench",
-      "name": "AgentBench",
-      "tags": [
-        "chatgpt",
-        "gpt-4",
-        "llm",
-        "llm-agent"
-      ],
-      "taskPatterns": [
-        "chatgpt",
-        "gpt 4",
-        "llm",
-        "llm agent"
-      ],
-      "oneLiner": "A Comprehensive Benchmark to Evaluate LLMs as Agents (ICLR'24)"
     },
     {
       "kind": "skill",
@@ -8916,30 +9360,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-davepoon-buildwithclaude",
-      "name": "buildwithclaude",
-      "tags": [
-        "claude",
-        "claude-code",
-        "claude-code-commands",
-        "claude-skills",
-        "cli-tool",
-        "commands",
-        "mcp",
-        "mcp-server"
-      ],
-      "taskPatterns": [
-        "claude",
-        "claude code",
-        "claude code commands",
-        "claude skills",
-        "cli tool",
-        "commands"
-      ],
-      "oneLiner": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-yilewang-llm-for-zotero",
       "name": "llm-for-zotero",
       "tags": [
@@ -8961,6 +9381,30 @@
         "rag"
       ],
       "oneLiner": "An open-source research agent system for your Zotero library."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-davepoon-buildwithclaude",
+      "name": "buildwithclaude",
+      "tags": [
+        "claude",
+        "claude-code",
+        "claude-code-commands",
+        "claude-skills",
+        "cli-tool",
+        "commands",
+        "mcp",
+        "mcp-server"
+      ],
+      "taskPatterns": [
+        "claude",
+        "claude code",
+        "claude code commands",
+        "claude skills",
+        "cli tool",
+        "commands"
+      ],
+      "oneLiner": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw"
     },
     {
       "kind": "skill",
@@ -9109,30 +9553,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-stravu-crystal",
-      "name": "crystal",
-      "tags": [
-        "agentic-ai",
-        "ai",
-        "ai-coding",
-        "anthropic",
-        "claude",
-        "claude-code",
-        "codex",
-        "cursor"
-      ],
-      "taskPatterns": [
-        "agentic ai",
-        "ai",
-        "ai coding",
-        "anthropic",
-        "claude",
-        "claude code"
-      ],
-      "oneLiner": "(Crystal is now Nimbalyst) Run multiple Codex and Claude Code AI sessions in parallel git worktrees. Test, compare approaches & manage AI-assisted development workflows in one desk"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-ifuryst-open-computer-use",
       "name": "open-computer-use",
       "tags": [
@@ -9154,6 +9574,30 @@
         "codex computer use"
       ],
       "oneLiner": "👾 Open Computer Use – Open-Source Alternative to Codex Computer Use"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-stravu-crystal",
+      "name": "crystal",
+      "tags": [
+        "agentic-ai",
+        "ai",
+        "ai-coding",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor"
+      ],
+      "taskPatterns": [
+        "agentic ai",
+        "ai",
+        "ai coding",
+        "anthropic",
+        "claude",
+        "claude code"
+      ],
+      "oneLiner": "(Crystal is now Nimbalyst) Run multiple Codex and Claude Code AI sessions in parallel git worktrees. Test, compare approaches & manage AI-assisted development workflows in one desk"
     },
     {
       "kind": "skill",
@@ -9253,30 +9697,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-genieincodebottle-generative-ai",
-      "name": "generative-ai",
-      "tags": [
-        "agentic-ai",
-        "agentic-framework",
-        "claude",
-        "gemini",
-        "genai",
-        "genai-usecase",
-        "generative-ai",
-        "interview-questions"
-      ],
-      "taskPatterns": [
-        "agentic ai",
-        "agentic framework",
-        "claude",
-        "gemini",
-        "genai",
-        "genai usecase"
-      ],
-      "oneLiner": "Comprehensive resources on Generative AI, including a detailed roadmap, projects, use cases, interview preparation, and coding preparation."
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-amelnagdy-delegate-skills",
       "name": "delegate-skills",
       "tags": [
@@ -9298,6 +9718,30 @@
         "codex"
       ],
       "oneLiner": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-genieincodebottle-generative-ai",
+      "name": "generative-ai",
+      "tags": [
+        "agentic-ai",
+        "agentic-framework",
+        "claude",
+        "gemini",
+        "genai",
+        "genai-usecase",
+        "generative-ai",
+        "interview-questions"
+      ],
+      "taskPatterns": [
+        "agentic ai",
+        "agentic framework",
+        "claude",
+        "gemini",
+        "genai",
+        "genai usecase"
+      ],
+      "oneLiner": "Comprehensive resources on Generative AI, including a detailed roadmap, projects, use cases, interview preparation, and coding preparation."
     },
     {
       "kind": "skill",
@@ -9455,7 +9899,9 @@
         "codex-cli",
         "ffmpeg",
         "keyframe-extraction",
-        "llm"
+        "llm",
+        "agent-skills",
+        "chatgpt"
       ],
       "taskPatterns": [
         "claude",
@@ -9463,7 +9909,9 @@
         "cli",
         "codex",
         "codex cli",
-        "ffmpeg"
+        "ffmpeg",
+        "agent skills",
+        "chatgpt"
       ],
       "oneLiner": "Let Claude (or any LLM) actually watch a video — scene-aware, deduplicated frames + transcript, from a URL or local file. Runs locally, MIT."
     },
@@ -9723,30 +10171,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-agentera-agently",
-      "name": "Agently",
-      "tags": [
-        "agent",
-        "agent-based-framework",
-        "agent-framework",
-        "chatglm",
-        "claude",
-        "deepseek",
-        "ernie",
-        "framework"
-      ],
-      "taskPatterns": [
-        "agent",
-        "agent based framework",
-        "agent framework",
-        "chatglm",
-        "claude",
-        "deepseek"
-      ],
-      "oneLiner": "[GenAI Application Development Framework]  🚀 Build GenAI application quick and easy 💬 Easy to interact with GenAI agent in code using structure data and chained-calls syntax 🧩 U"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-hhyqhh-inno-agent",
       "name": "inno-agent",
       "tags": [
@@ -9768,6 +10192,30 @@
         "personal knowledge management"
       ],
       "oneLiner": "An open-source personal learning agent with three-layer memory (learner profile / wiki knowledge base / cross-conversation recall), a proactive scheduler, personal IM channels, and"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-agentera-agently",
+      "name": "Agently",
+      "tags": [
+        "agent",
+        "agent-based-framework",
+        "agent-framework",
+        "chatglm",
+        "claude",
+        "deepseek",
+        "ernie",
+        "framework"
+      ],
+      "taskPatterns": [
+        "agent",
+        "agent based framework",
+        "agent framework",
+        "chatglm",
+        "claude",
+        "deepseek"
+      ],
+      "oneLiner": "[GenAI Application Development Framework]  🚀 Build GenAI application quick and easy 💬 Easy to interact with GenAI agent in code using structure data and chained-calls syntax 🧩 U"
     },
     {
       "kind": "skill",
@@ -9836,6 +10284,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-saladday-pi-from-scratch",
+      "name": "pi-from-scratch",
+      "tags": [
+        "agent-loop",
+        "ai-agent",
+        "coding-agent",
+        "llm",
+        "llm-agent",
+        "pi",
+        "pi-agent",
+        "tool-calling"
+      ],
+      "taskPatterns": [
+        "agent loop",
+        "ai agent",
+        "coding agent",
+        "llm",
+        "llm agent",
+        "pi"
+      ],
+      "oneLiner": "600 行 TypeScript 写成的超级迷你版 pi，让你轻松从 0 写出属于你的 pi-agent"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-nomadamas-cozyclay",
       "name": "CozyClay",
       "tags": [
@@ -9881,30 +10353,6 @@
         "cli"
       ],
       "oneLiner": "Continuously sync your AI setups with one command. Codebase tailor suited agent skills, MCPs and config files for Claude Code, Cursor, and Codex."
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-saladday-pi-from-scratch",
-      "name": "pi-from-scratch",
-      "tags": [
-        "agent-loop",
-        "ai-agent",
-        "coding-agent",
-        "llm",
-        "llm-agent",
-        "pi",
-        "pi-agent",
-        "tool-calling"
-      ],
-      "taskPatterns": [
-        "agent loop",
-        "ai agent",
-        "coding agent",
-        "llm",
-        "llm agent",
-        "pi"
-      ],
-      "oneLiner": "600 行 TypeScript 写成的超级迷你版 pi，让你轻松从 0 写出属于你的 pi-agent"
     },
     {
       "kind": "skill",
@@ -9956,6 +10404,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-aimeoa-hanshuang-codex",
+      "name": "hanshuang-codex",
+      "tags": [
+        "ai",
+        "codex",
+        "codex-cli",
+        "desktop-app",
+        "jailbreak",
+        "llm",
+        "openai-codex",
+        "prompt-injection"
+      ],
+      "taskPatterns": [
+        "ai",
+        "codex",
+        "codex cli",
+        "desktop app",
+        "jailbreak",
+        "llm"
+      ],
+      "oneLiner": "针对GPT 6.0,workbuddyV4.1flash的破甲实验项目"
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-ant-research-antomnievo",
       "name": "AntOmniEvo",
       "tags": [
@@ -9985,26 +10457,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-showlab-awesome-gui-agent",
-      "name": "Awesome-GUI-Agent",
-      "tags": [
-        "ai-assistant",
-        "awesome",
-        "graphical-user-interface",
-        "gui-agents",
-        "llm-agent"
-      ],
-      "taskPatterns": [
-        "ai assistant",
-        "awesome",
-        "graphical user interface",
-        "gui agents",
-        "llm agent"
-      ],
-      "oneLiner": "💻 A curated list of papers and resources for multi-modal Graphical User Interface (GUI) agents."
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-zen4-bit-proxima",
       "name": "Proxima",
       "tags": [
@@ -10026,6 +10478,56 @@
         "chatgpt"
       ],
       "oneLiner": "Multi-AI MCP Server - Connect ChatGPT, Claude, Gemini & Perplexity to your coding tools without any API"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-showlab-awesome-gui-agent",
+      "name": "Awesome-GUI-Agent",
+      "tags": [
+        "ai-assistant",
+        "awesome",
+        "graphical-user-interface",
+        "gui-agents",
+        "llm-agent"
+      ],
+      "taskPatterns": [
+        "ai assistant",
+        "awesome",
+        "graphical user interface",
+        "gui agents",
+        "llm agent"
+      ],
+      "oneLiner": "💻 A curated list of papers and resources for multi-modal Graphical User Interface (GUI) agents."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-desplega-ai-agent-swarm",
+      "name": "agent-swarm",
+      "tags": [
+        "agent-coordination",
+        "agent-harness",
+        "agent-infrastructure",
+        "agent-os",
+        "agent-runtime",
+        "agent-swarm",
+        "agent-teams",
+        "agentic-os",
+        "agentic-workflows",
+        "ai-agents",
+        "agent-platform"
+      ],
+      "taskPatterns": [
+        "agent coordination",
+        "agent harness",
+        "agent infrastructure",
+        "agent os",
+        "agent runtime",
+        "agent swarm",
+        "agent teams",
+        "agentic os",
+        "agent platform"
+      ],
+      "oneLiner": "Your Company Agentic Operating System"
     },
     {
       "kind": "skill",
@@ -10053,55 +10555,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-desplega-ai-agent-swarm",
-      "name": "agent-swarm",
+      "id": "github-skill-nb-corp-gpt-with-taste",
+      "name": "gpt-with-taste",
       "tags": [
-        "agent-coordination",
         "agent-harness",
-        "agent-infrastructure",
-        "agent-os",
-        "agent-runtime",
-        "agent-swarm",
-        "agent-teams",
-        "agentic-os",
-        "agentic-workflows",
-        "ai-agents"
+        "agents-md",
+        "ai-agents",
+        "ai-coding",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "codex-cli"
       ],
       "taskPatterns": [
-        "agent coordination",
         "agent harness",
-        "agent infrastructure",
-        "agent os",
-        "agent runtime",
-        "agent swarm",
-        "agent teams",
-        "agentic os"
+        "agents md",
+        "ai agents",
+        "ai coding",
+        "anti slop",
+        "claude code"
       ],
-      "oneLiner": "Your Company Agentic Operating System"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-aimeoa-hanshuang-codex",
-      "name": "hanshuang-codex",
-      "tags": [
-        "ai",
-        "codex",
-        "codex-cli",
-        "desktop-app",
-        "jailbreak",
-        "llm",
-        "openai-codex",
-        "prompt-injection"
-      ],
-      "taskPatterns": [
-        "ai",
-        "codex",
-        "codex cli",
-        "desktop app",
-        "jailbreak",
-        "llm"
-      ],
-      "oneLiner": "针对GPT 6.0,workbuddyV4.1flash的破甲实验项目"
+      "oneLiner": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools."
     },
     {
       "kind": "skill",
@@ -10126,6 +10600,30 @@
         "build123d"
       ],
       "oneLiner": "MAC (Multi-Agent CAD): A decoupled multi-agent framework for text-to-CAD generation via constrained test-time compute"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-sodiumsun-agenttrail",
+      "name": "agenttrail",
+      "tags": [
+        "agent-monitoring",
+        "agent-observability",
+        "ai-agents",
+        "ai-coding-agents",
+        "claude-code",
+        "coding-agents",
+        "cursor-ai",
+        "dashboard"
+      ],
+      "taskPatterns": [
+        "agent monitoring",
+        "agent observability",
+        "ai agents",
+        "ai coding agents",
+        "claude code",
+        "coding agents"
+      ],
+      "oneLiner": "Local observability for AI coding agents. Agenttrail Map shows your project as a live map of what each agent is working on, in the browser or natively in Herdr."
     },
     {
       "kind": "skill",
@@ -10176,30 +10674,6 @@
         "ai tools"
       ],
       "oneLiner": "Low code tool to rapidly build and coordinate multi-agent teams"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-sodiumsun-agenttrail",
-      "name": "agenttrail",
-      "tags": [
-        "agent-monitoring",
-        "agent-observability",
-        "ai-agents",
-        "ai-coding-agents",
-        "claude-code",
-        "coding-agents",
-        "cursor-ai",
-        "dashboard"
-      ],
-      "taskPatterns": [
-        "agent monitoring",
-        "agent observability",
-        "ai agents",
-        "ai coding agents",
-        "claude code",
-        "coding agents"
-      ],
-      "oneLiner": "Local observability for AI coding agents. Agenttrail Map shows your project as a live map of what each agent is working on, in the browser or natively in Herdr."
     },
     {
       "kind": "skill",
@@ -10317,30 +10791,6 @@
         "claude code"
       ],
       "oneLiner": "Lightweight Agent Workstation for Codex CLI + Claude Code — with task scheduler, git worktree & remote control"
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-nb-corp-gpt-with-taste",
-      "name": "gpt-with-taste",
-      "tags": [
-        "agent-harness",
-        "agents-md",
-        "ai-agents",
-        "ai-coding",
-        "anti-slop",
-        "claude-code",
-        "codex",
-        "codex-cli"
-      ],
-      "taskPatterns": [
-        "agent harness",
-        "agents md",
-        "ai agents",
-        "ai coding",
-        "anti slop",
-        "claude code"
-      ],
-      "oneLiner": "Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki & 7 more harne"
     },
     {
       "kind": "skill",
@@ -10473,6 +10923,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-microsoftdocs-agent-skills",
+      "name": "Agent-Skills",
+      "tags": [
+        "agent",
+        "agent-skills",
+        "agentic-skills",
+        "agentskill",
+        "ai",
+        "ai-agents",
+        "ai-coding",
+        "azure"
+      ],
+      "taskPatterns": [
+        "agent",
+        "agent skills",
+        "agentic skills",
+        "agentskill",
+        "ai",
+        "ai agents"
+      ],
+      "oneLiner": "Curated Agent Skills for Microsoft & Azure – giving AI coding assistants structured, real-time expertise from Microsoft Learn docs."
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-keli-wen-agy-staff",
       "name": "agy-staff",
       "tags": [
@@ -10498,30 +10972,6 @@
         "benchmark"
       ],
       "oneLiner": "Hire Google's Antigravity CLI (agy) as a fast Gemini staffer for Claude Code and OpenAI Codex."
-    },
-    {
-      "kind": "skill",
-      "id": "github-skill-microsoftdocs-agent-skills",
-      "name": "Agent-Skills",
-      "tags": [
-        "agent",
-        "agent-skills",
-        "agentic-skills",
-        "agentskill",
-        "ai",
-        "ai-agents",
-        "ai-coding",
-        "azure"
-      ],
-      "taskPatterns": [
-        "agent",
-        "agent skills",
-        "agentic skills",
-        "agentskill",
-        "ai",
-        "ai agents"
-      ],
-      "oneLiner": "Curated Agent Skills for Microsoft & Azure – giving AI coding assistants structured, real-time expertise from Microsoft Learn docs."
     },
     {
       "kind": "skill",
@@ -10694,6 +11144,30 @@
     },
     {
       "kind": "skill",
+      "id": "github-skill-zmgid-kivio",
+      "name": "kivio",
+      "tags": [
+        "ai-agent",
+        "byok",
+        "claude-code",
+        "desktop-app",
+        "macos",
+        "mcp",
+        "ocr",
+        "openai-codex"
+      ],
+      "taskPatterns": [
+        "ai agent",
+        "byok",
+        "claude code",
+        "desktop app",
+        "macos",
+        "mcp"
+      ],
+      "oneLiner": "Open-source desktop workspace for the coding CLIs you already use (Claude Code, Codex, OpenCode, and more), plus a Rust agent, translation, and screen Q&A."
+    },
+    {
+      "kind": "skill",
       "id": "github-skill-roggeohta-awesome-codex-cli",
       "name": "awesome-codex-cli",
       "tags": [
@@ -10718,30 +11192,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-waybarrios-opencode-power-pack",
-      "name": "opencode-power-pack",
-      "tags": [
-        "ai-agents",
-        "anthropic",
-        "claude-code",
-        "code-review",
-        "codex",
-        "codex-cli",
-        "developer-tools",
-        "gradio"
-      ],
-      "taskPatterns": [
-        "ai agents",
-        "anthropic",
-        "claude code",
-        "code review",
-        "codex",
-        "codex cli"
-      ],
-      "oneLiner": "55 rigorous skills for Claude Code, Codex, OpenCode 1 and 2, and Pi: code review, security audit, feature development, frontend design, MCP tools, Hugging Face ML/training, and mor"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-wsl043-dsh-codex-subscription",
       "name": "dsh-codex-subscription",
       "tags": [
@@ -10763,6 +11213,30 @@
         "codex"
       ],
       "oneLiner": "Use your ChatGPT Plus / Pro (Codex) subscription in DeepSeek Harness (DSH): GPT-6 & Codex models, images, web search and quota via ChatGPT sign-in — no OpenAI API key. Beta: contro"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-waybarrios-opencode-power-pack",
+      "name": "opencode-power-pack",
+      "tags": [
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "code-review",
+        "codex",
+        "codex-cli",
+        "developer-tools",
+        "gradio"
+      ],
+      "taskPatterns": [
+        "ai agents",
+        "anthropic",
+        "claude code",
+        "code review",
+        "codex",
+        "codex cli"
+      ],
+      "oneLiner": "55 rigorous skills for Claude Code, Codex, OpenCode 1 and 2, and Pi: code review, security audit, feature development, frontend design, MCP tools, Hugging Face ML/training, and mor"
     },
     {
       "kind": "skill",
@@ -10907,30 +11381,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-makson179-bello",
-      "name": "Bello",
-      "tags": [
-        "agentic-ai",
-        "agentic-workflow",
-        "ai-agents",
-        "ai-coding",
-        "automation",
-        "autonomous-agents",
-        "cli",
-        "codex"
-      ],
-      "taskPatterns": [
-        "agentic ai",
-        "agentic workflow",
-        "ai agents",
-        "ai coding",
-        "automation",
-        "autonomous agents"
-      ],
-      "oneLiner": "3x more usage on your coding agent, same quality. Have an multi-agent setup in mind? Bello already supports it. Mix models, run agents in parallel, have them check each other’s wor"
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-calebycj-codex-rehome",
       "name": "codex-rehome",
       "tags": [
@@ -10952,6 +11402,30 @@
         "codex migration"
       ],
       "oneLiner": "Offline Codex Desktop migration for Windows and macOS."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-makson179-bello",
+      "name": "Bello",
+      "tags": [
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "ai-coding",
+        "automation",
+        "autonomous-agents",
+        "cli",
+        "codex"
+      ],
+      "taskPatterns": [
+        "agentic ai",
+        "agentic workflow",
+        "ai agents",
+        "ai coding",
+        "automation",
+        "autonomous agents"
+      ],
+      "oneLiner": "3x more usage on your coding agent, same quality. Have an multi-agent setup in mind? Bello already supports it. Mix models, run agents in parallel, have them check each other’s wor"
     },
     {
       "kind": "skill",
@@ -11003,30 +11477,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-ifuryst-open-browser-use",
-      "name": "open-browser-use",
-      "tags": [
-        "ai-agent",
-        "ai-agents",
-        "browser-automation",
-        "browser-use",
-        "browser-use-agent",
-        "cdp",
-        "chrome-automation",
-        "chrome-devtools-protocol"
-      ],
-      "taskPatterns": [
-        "ai agent",
-        "ai agents",
-        "browser automation",
-        "browser use",
-        "browser use agent",
-        "cdp"
-      ],
-      "oneLiner": "🔮 Platform-neutral Browser Use for AI agents: real Chrome automation with a CLI + SDKs, no lock-in, dead simple."
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-sleepybq-memosync",
       "name": "MemoSync",
       "tags": [
@@ -11048,6 +11498,30 @@
         "claude code"
       ],
       "oneLiner": "Co-manage memory with your coding agent across sessions. A local workbench for Claude Code, Codex, Pi and OpenCode."
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-ifuryst-open-browser-use",
+      "name": "open-browser-use",
+      "tags": [
+        "ai-agent",
+        "ai-agents",
+        "browser-automation",
+        "browser-use",
+        "browser-use-agent",
+        "cdp",
+        "chrome-automation",
+        "chrome-devtools-protocol"
+      ],
+      "taskPatterns": [
+        "ai agent",
+        "ai agents",
+        "browser automation",
+        "browser use",
+        "browser use agent",
+        "cdp"
+      ],
+      "oneLiner": "🔮 Platform-neutral Browser Use for AI agents: real Chrome automation with a CLI + SDKs, no lock-in, dead simple."
     },
     {
       "kind": "skill",
@@ -11101,30 +11575,6 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-jamesshi96-project-butler",
-      "name": "project-butler",
-      "tags": [
-        "ai-agent",
-        "ai-coding",
-        "ai-workflow",
-        "changelog",
-        "claude-code",
-        "claude-skill",
-        "codex",
-        "coding-assistant"
-      ],
-      "taskPatterns": [
-        "ai agent",
-        "ai coding",
-        "ai workflow",
-        "changelog",
-        "claude code",
-        "claude skill"
-      ],
-      "oneLiner": "Project memory system for AI coding assistants (Claude Code, Cursor, Codex): session logs, project wiki, rules, TODOs, and handoff."
-    },
-    {
-      "kind": "skill",
       "id": "github-skill-neeeophytee-finding-unknowns-skills",
       "name": "finding-unknowns-skills",
       "tags": [
@@ -11149,27 +11599,27 @@
     },
     {
       "kind": "skill",
-      "id": "github-skill-mrpmohiburrahman-rnui-dev",
-      "name": "rnui.dev",
+      "id": "github-skill-jamesshi96-project-butler",
+      "name": "project-butler",
       "tags": [
-        "animations",
-        "awesome",
-        "awesome-list",
-        "expo",
-        "mobile-development",
-        "nextjs",
-        "openai-codex",
-        "react-native"
+        "ai-agent",
+        "ai-coding",
+        "ai-workflow",
+        "changelog",
+        "claude-code",
+        "claude-skill",
+        "codex",
+        "coding-assistant"
       ],
       "taskPatterns": [
-        "animations",
-        "awesome",
-        "awesome list",
-        "expo",
-        "mobile development",
-        "nextjs"
+        "ai agent",
+        "ai coding",
+        "ai workflow",
+        "changelog",
+        "claude code",
+        "claude skill"
       ],
-      "oneLiner": "Curated catalog of React Native UI components, animations, and design inspiration. AI-assisted ingestion via OpenAI Codex."
+      "oneLiner": "Project memory system for AI coding assistants (Claude Code, Cursor, Codex): session logs, project wiki, rules, TODOs, and handoff."
     },
     {
       "kind": "skill",
@@ -11194,6 +11644,30 @@
         "image to ui"
       ],
       "oneLiner": "Image2 UI by ONDesign — open-source UI generation toolkit for OpenAI Codex. Turn screenshots and ideas into editable frontend code.｜基于 OpenAI Codex 的开源 UI 生成工具，将截图或想法变成可编辑、可交互的前端界面"
+    },
+    {
+      "kind": "skill",
+      "id": "github-skill-mrpmohiburrahman-rnui-dev",
+      "name": "rnui.dev",
+      "tags": [
+        "animations",
+        "awesome",
+        "awesome-list",
+        "expo",
+        "mobile-development",
+        "nextjs",
+        "openai-codex",
+        "react-native"
+      ],
+      "taskPatterns": [
+        "animations",
+        "awesome",
+        "awesome list",
+        "expo",
+        "mobile development",
+        "nextjs"
+      ],
+      "oneLiner": "Curated catalog of React Native UI components, animations, and design inspiration. AI-assisted ingestion via OpenAI Codex."
     },
     {
       "kind": "skill",

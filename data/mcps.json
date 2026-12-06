@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:25:45.782Z",
+  "updatedAt": "2026-12-06T22:35:51.698Z",
   "items": [
     {
       "id": "github-n8n-io-n8n",
@@ -53,7 +53,7 @@
       "github": "https://github.com/n8n-io/n8n",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 212481,
+      "stars": 213323,
       "sourceUpdatedAt": "2026-09-28T15:37:19Z"
     },
     {
@@ -93,7 +93,7 @@
       "github": "https://github.com/google-gemini/gemini-cli",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 109379,
+      "stars": 109699,
       "sourceUpdatedAt": "2026-09-28T14:31:33Z"
     },
     {
@@ -147,7 +147,7 @@
       "github": "https://github.com/D4Vinci/Scrapling",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 107051,
+      "stars": 108292,
       "sourceUpdatedAt": "2026-09-28T15:44:45Z"
     },
     {
@@ -193,7 +193,7 @@
       "github": "https://github.com/koala73/worldmonitor",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 91320,
+      "stars": 91557,
       "sourceUpdatedAt": "2026-09-28T15:44:24Z"
     },
     {
@@ -247,7 +247,7 @@
       "github": "https://github.com/ruvnet/ruflo",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 82662,
+      "stars": 82974,
       "sourceUpdatedAt": "2026-09-28T15:40:25Z"
     },
     {
@@ -279,7 +279,7 @@
       "github": "https://github.com/upstash/context7",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 65651,
+      "stars": 65983,
       "sourceUpdatedAt": "2026-09-28T15:28:25Z"
     },
     {
@@ -329,7 +329,7 @@
       "github": "https://github.com/sansan0/TrendRadar",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 63958,
+      "stars": 64132,
       "sourceUpdatedAt": "2026-09-28T15:36:49Z"
     },
     {
@@ -371,7 +371,7 @@
       "github": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 59823,
+      "stars": 61313,
       "sourceUpdatedAt": "2026-09-28T15:12:39Z"
     },
     {
@@ -425,7 +425,7 @@
       "github": "https://github.com/DeusData/codebase-memory-mcp",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 49335,
+      "stars": 49704,
       "sourceUpdatedAt": "2026-09-28T15:49:56Z"
     },
     {
@@ -469,7 +469,7 @@
       "github": "https://github.com/reactive-resume/reactive-resume",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 46212,
+      "stars": 46411,
       "sourceUpdatedAt": "2026-09-28T15:36:22Z"
     },
     {
@@ -517,7 +517,7 @@
       "github": "https://github.com/bytedance/UI-TARS-desktop",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 39601,
+      "stars": 39611,
       "sourceUpdatedAt": "2026-09-28T14:33:05Z"
     },
     {
@@ -565,7 +565,7 @@
       "github": "https://github.com/DayuanJiang/next-ai-draw-io",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 37241,
+      "stars": 37385,
       "sourceUpdatedAt": "2026-10-18T17:19:45Z"
     },
     {
@@ -594,7 +594,7 @@
       "github": "https://github.com/github/github-mcp-server",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 34847,
+      "stars": 35027,
       "sourceUpdatedAt": "2026-09-28T15:29:55Z"
     },
     {
@@ -648,7 +648,7 @@
       "github": "https://github.com/mksglu/context-mode",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 34601,
+      "stars": 34915,
       "sourceUpdatedAt": "2026-09-28T15:25:15Z"
     },
     {
@@ -694,7 +694,7 @@
       "github": "https://github.com/oraios/serena",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 31821,
+      "stars": 32006,
       "sourceUpdatedAt": "2026-09-28T14:42:12Z"
     },
     {
@@ -793,7 +793,7 @@
       "github": "https://github.com/assafelovic/gpt-researcher",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 30986,
+      "stars": 31083,
       "sourceUpdatedAt": "2026-09-28T15:50:38Z"
     },
     {
@@ -843,7 +843,7 @@
       "github": "https://github.com/yikart/AiToEarn",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 28875,
+      "stars": 29101,
       "sourceUpdatedAt": "2026-11-08T20:05:43Z"
     },
     {
@@ -895,7 +895,7 @@
       "github": "https://github.com/pascalorg/editor",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 25887,
+      "stars": 26034,
       "sourceUpdatedAt": "2026-09-28T14:46:18Z"
     },
     {
@@ -942,120 +942,8 @@
       "github": "https://github.com/activepieces/activepieces",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 25788,
+      "stars": 25923,
       "sourceUpdatedAt": "2026-09-28T15:16:15Z"
-    },
-    {
-      "id": "github-modelcontextprotocol-python-sdk",
-      "name": "python-sdk",
-      "url": "https://github.com/modelcontextprotocol/python-sdk",
-      "oneLiner": "The official Python SDK for Model Context Protocol servers and clients",
-      "tags": [
-        "mcp",
-        "mcp-client",
-        "mcp-server",
-        "python"
-      ],
-      "taskPatterns": [
-        "mcp",
-        "mcp client",
-        "mcp server",
-        "python"
-      ],
-      "keywords": [
-        "modelcontextprotocol/python-sdk",
-        "modelcontextprotocol",
-        "mcp",
-        "mcp-client",
-        "mcp-server",
-        "python"
-      ],
-      "transport": "stdio",
-      "github": "https://github.com/modelcontextprotocol/python-sdk",
-      "verified": false,
-      "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 25010,
-      "sourceUpdatedAt": "2026-09-28T15:12:30Z"
-    },
-    {
-      "id": "github-czlonkowski-n8n-mcp",
-      "name": "n8n-mcp",
-      "url": "https://github.com/czlonkowski/n8n-mcp",
-      "oneLiner": "A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you",
-      "tags": [
-        "mcp",
-        "mcp-server",
-        "n8n",
-        "workflows"
-      ],
-      "taskPatterns": [
-        "mcp",
-        "mcp server",
-        "n8n",
-        "workflows"
-      ],
-      "keywords": [
-        "czlonkowski/n8n-mcp",
-        "czlonkowski",
-        "mcp",
-        "mcp-server",
-        "n8n",
-        "workflows"
-      ],
-      "transport": "stdio",
-      "github": "https://github.com/czlonkowski/n8n-mcp",
-      "verified": false,
-      "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 23330,
-      "sourceUpdatedAt": "2026-09-28T15:43:01Z"
-    },
-    {
-      "id": "github-1panel-dev-maxkb",
-      "name": "MaxKB",
-      "url": "https://github.com/1Panel-dev/MaxKB",
-      "oneLiner": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
-      "tags": [
-        "agent",
-        "agentic-ai",
-        "chatbot",
-        "deepseek-r1",
-        "knowledgebase",
-        "langchain",
-        "llama3",
-        "llm"
-      ],
-      "taskPatterns": [
-        "agent",
-        "agentic ai",
-        "chatbot",
-        "deepseek r1",
-        "knowledgebase",
-        "langchain"
-      ],
-      "keywords": [
-        "1Panel-dev/MaxKB",
-        "1Panel-dev",
-        "agent",
-        "agentic-ai",
-        "chatbot",
-        "deepseek-r1",
-        "knowledgebase",
-        "langchain",
-        "llama3",
-        "llm",
-        "maxkb",
-        "mcp-server",
-        "ollama",
-        "pgvector",
-        "qwen3",
-        "rag"
-      ],
-      "transport": "stdio",
-      "github": "https://github.com/1Panel-dev/MaxKB",
-      "verified": false,
-      "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 23229,
-      "sourceUpdatedAt": "2026-09-28T10:03:27Z"
     },
     {
       "id": "github-xerj-org-xerj",
@@ -1108,8 +996,174 @@
       "github": "https://github.com/xerj-org/xerj",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 22740,
+      "stars": 25118,
       "sourceUpdatedAt": "2026-11-01T19:58:49Z"
+    },
+    {
+      "id": "github-modelcontextprotocol-python-sdk",
+      "name": "python-sdk",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "oneLiner": "The official Python SDK for Model Context Protocol servers and clients",
+      "tags": [
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "python"
+      ],
+      "taskPatterns": [
+        "mcp",
+        "mcp client",
+        "mcp server",
+        "python"
+      ],
+      "keywords": [
+        "modelcontextprotocol/python-sdk",
+        "modelcontextprotocol",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "python"
+      ],
+      "transport": "stdio",
+      "github": "https://github.com/modelcontextprotocol/python-sdk",
+      "verified": false,
+      "securityNote": "Community MCP repository. Review permissions and source before use.",
+      "stars": 25082,
+      "sourceUpdatedAt": "2026-09-28T15:12:30Z"
+    },
+    {
+      "id": "github-czlonkowski-n8n-mcp",
+      "name": "n8n-mcp",
+      "url": "https://github.com/czlonkowski/n8n-mcp",
+      "oneLiner": "A MCP for Claude Desktop / Claude Code / Windsurf / Cursor to build n8n workflows for you",
+      "tags": [
+        "mcp",
+        "mcp-server",
+        "n8n",
+        "workflows"
+      ],
+      "taskPatterns": [
+        "mcp",
+        "mcp server",
+        "n8n",
+        "workflows"
+      ],
+      "keywords": [
+        "czlonkowski/n8n-mcp",
+        "czlonkowski",
+        "mcp",
+        "mcp-server",
+        "n8n",
+        "workflows"
+      ],
+      "transport": "stdio",
+      "github": "https://github.com/czlonkowski/n8n-mcp",
+      "verified": false,
+      "securityNote": "Community MCP repository. Review permissions and source before use.",
+      "stars": 23353,
+      "sourceUpdatedAt": "2026-09-28T15:43:01Z"
+    },
+    {
+      "id": "github-1panel-dev-maxkb",
+      "name": "MaxKB",
+      "url": "https://github.com/1Panel-dev/MaxKB",
+      "oneLiner": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
+      "tags": [
+        "agent",
+        "agentic-ai",
+        "chatbot",
+        "deepseek-r1",
+        "knowledgebase",
+        "langchain",
+        "llama3",
+        "llm"
+      ],
+      "taskPatterns": [
+        "agent",
+        "agentic ai",
+        "chatbot",
+        "deepseek r1",
+        "knowledgebase",
+        "langchain"
+      ],
+      "keywords": [
+        "1Panel-dev/MaxKB",
+        "1Panel-dev",
+        "agent",
+        "agentic-ai",
+        "chatbot",
+        "deepseek-r1",
+        "knowledgebase",
+        "langchain",
+        "llama3",
+        "llm",
+        "maxkb",
+        "mcp-server",
+        "ollama",
+        "pgvector",
+        "qwen3",
+        "rag"
+      ],
+      "transport": "stdio",
+      "github": "https://github.com/1Panel-dev/MaxKB",
+      "verified": false,
+      "securityNote": "Community MCP repository. Review permissions and source before use.",
+      "stars": 23260,
+      "sourceUpdatedAt": "2026-09-28T10:03:27Z"
+    },
+    {
+      "id": "github-zhouxiaoka-autoclip",
+      "name": "autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "oneLiner": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok",
+      "tags": [
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first"
+      ],
+      "taskPatterns": [
+        "ai agent",
+        "ai video editor",
+        "claude code",
+        "content repurposing",
+        "desktop app",
+        "douyin"
+      ],
+      "keywords": [
+        "zhouxiaoka/autoclip",
+        "zhouxiaoka",
+        "ai-agent",
+        "ai-video-editor",
+        "claude-code",
+        "content-repurposing",
+        "desktop-app",
+        "douyin",
+        "instagram-reels",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "opusclip-alternative",
+        "podcast",
+        "subtitles",
+        "tiktok",
+        "video-clipping",
+        "video-editing-software",
+        "whisper",
+        "xiaohongshu",
+        "youtube-shorts"
+      ],
+      "transport": "stdio",
+      "github": "https://github.com/zhouxiaoka/autoclip",
+      "verified": false,
+      "securityNote": "Community MCP repository. Review permissions and source before use.",
+      "stars": 22627,
+      "sourceUpdatedAt": "2026-11-29T22:18:35Z"
     },
     {
       "id": "github-evil0ctal-douyin-tiktok-download-api",
@@ -1162,7 +1216,7 @@
       "github": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 21619,
+      "stars": 21773,
       "sourceUpdatedAt": "2026-09-28T15:07:53Z"
     },
     {
@@ -1216,7 +1270,7 @@
       "github": "https://github.com/modelscope/FunASR",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 21165,
+      "stars": 21228,
       "sourceUpdatedAt": "2026-09-28T13:57:30Z"
     },
     {
@@ -1270,7 +1324,7 @@
       "github": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 20104,
+      "stars": 20499,
       "sourceUpdatedAt": "2026-09-28T15:49:12Z"
     },
     {
@@ -1328,6 +1382,38 @@
       "sourceUpdatedAt": "2026-11-22T19:29:33Z"
     },
     {
+      "id": "github-apify-apify-mcp-server",
+      "name": "apify-mcp-server",
+      "url": "https://github.com/apify/apify-mcp-server",
+      "oneLiner": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, ",
+      "tags": [
+        "agents",
+        "ai",
+        "mcp",
+        "mcp-server"
+      ],
+      "taskPatterns": [
+        "agents",
+        "ai",
+        "mcp",
+        "mcp server"
+      ],
+      "keywords": [
+        "apify/apify-mcp-server",
+        "apify",
+        "agents",
+        "ai",
+        "mcp",
+        "mcp-server"
+      ],
+      "transport": "stdio",
+      "github": "https://github.com/apify/apify-mcp-server",
+      "verified": false,
+      "securityNote": "Community MCP repository. Review permissions and source before use.",
+      "stars": 19544,
+      "sourceUpdatedAt": "2026-11-22T21:13:02Z"
+    },
+    {
       "id": "github-nukeop-nuclear",
       "name": "nuclear",
       "url": "https://github.com/nukeop/nuclear",
@@ -1374,94 +1460,8 @@
       "github": "https://github.com/nukeop/nuclear",
       "verified": false,
       "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 19032,
+      "stars": 19105,
       "sourceUpdatedAt": "2026-09-28T15:27:59Z"
-    },
-    {
-      "id": "github-zhouxiaoka-autoclip",
-      "name": "autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "oneLiner": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok",
-      "tags": [
-        "ai-agent",
-        "ai-video-editor",
-        "claude-code",
-        "content-repurposing",
-        "desktop-app",
-        "douyin",
-        "instagram-reels",
-        "local-first"
-      ],
-      "taskPatterns": [
-        "ai agent",
-        "ai video editor",
-        "claude code",
-        "content repurposing",
-        "desktop app",
-        "douyin"
-      ],
-      "keywords": [
-        "zhouxiaoka/autoclip",
-        "zhouxiaoka",
-        "ai-agent",
-        "ai-video-editor",
-        "claude-code",
-        "content-repurposing",
-        "desktop-app",
-        "douyin",
-        "instagram-reels",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "open-source",
-        "opusclip-alternative",
-        "podcast",
-        "subtitles",
-        "tiktok",
-        "video-clipping",
-        "video-editing-software",
-        "whisper",
-        "xiaohongshu",
-        "youtube-shorts"
-      ],
-      "transport": "stdio",
-      "github": "https://github.com/zhouxiaoka/autoclip",
-      "verified": false,
-      "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 18604,
-      "sourceUpdatedAt": "2026-11-29T22:18:35Z"
-    },
-    {
-      "id": "github-apify-apify-mcp-server",
-      "name": "apify-mcp-server",
-      "url": "https://github.com/apify/apify-mcp-server",
-      "oneLiner": "The Apify MCP server enables your AI agents to extract data from social media, search engines, maps, e-commerce sites, or any other website using thousands of ready-made scrapers, ",
-      "tags": [
-        "agents",
-        "ai",
-        "mcp",
-        "mcp-server"
-      ],
-      "taskPatterns": [
-        "agents",
-        "ai",
-        "mcp",
-        "mcp server"
-      ],
-      "keywords": [
-        "apify/apify-mcp-server",
-        "apify",
-        "agents",
-        "ai",
-        "mcp",
-        "mcp-server"
-      ],
-      "transport": "stdio",
-      "github": "https://github.com/apify/apify-mcp-server",
-      "verified": false,
-      "securityNote": "Community MCP repository. Review permissions and source before use.",
-      "stars": 18442,
-      "sourceUpdatedAt": "2026-11-22T21:13:02Z"
     },
     {
       "id": "github-microsoft-mcp-for-beginners",
